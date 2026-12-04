@@ -1,0 +1,42 @@
+# DatasetSearcher machine settings. Copy to config.yaml (gitignored) and fill in.
+# Everything about one search lives in a searches/*.search.yaml file instead.
+#
+# Any key or the contact may be a plain value or a pointer:
+#   env:NAME      an environment variable
+#   file:PATH     a file's contents (kaggle.json is parsed)
+#   cmd:COMMAND   a command's output, e.g. cmd:gh auth token
+# An unknown setting is an error, not a silently ignored typo.
+
+# Sent as mailto in the User-Agent and to Europe PMC, OpenAlex, Crossref and
+# NCBI, which give faster, steadier access to identified clients.
+contact_email: env:DSEARCH_CONTACT_EMAIL
+
+# results/<search name>/<run id>/ ; relative paths resolve beside this file.
+output_dir: ./results
+# HTTP response cache shared by all runs; makes resumed and repeated runs cheap.
+cache_dir: ~/.cache/datasetsearcher
+cache_days: 30
+
+defaults:
+  cap: 1000          # most records retrieved per query (the log keeps the full count)
+  workers: 8         # providers searched at the same time
+  max_failures: 5    # consecutive failed queries before a provider is paused for the run
+
+# All optional unless a provider says it needs one (`dsearch providers`).
+# `dsearch keys import <PaperReferenceManager config.yaml>` fills matching ones.
+keys:
+  github: cmd:gh auth token           # GitHub code/repository search requires a token
+  huggingface: ""                     # hf_... ; raises rate limits
+  kaggle: file:~/.kaggle/kaggle.json  # Kaggle requires username + key
+  openalex: ""                        # free at openalex.org; higher limits
+  semanticscholar: ""                 # free on request; anonymous access is shared and throttled
+  ncbi: ""                            # NCBI E-utilities: 10 instead of 3 requests a second
+  zenodo: ""                          # personal access token: pages of 100 instead of 25
+  osf: ""
+  figshare: ""
+  core: ""
+
+# Per-provider settings: enabled: false, min_interval (seconds between
+# requests), and each provider's own options (listed by `dsearch providers -v`).
+providers:
+  dryad: {min_interval: 2}            # about 30 anonymous requests a minute

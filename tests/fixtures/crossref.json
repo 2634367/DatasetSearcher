@@ -1,0 +1,143 @@
+{
+ "provider": "crossref",
+ "query": "inner speech fMRI",
+ "responses": [
+  {
+   "status": "ok",
+   "message-type": "work-list",
+   "message-version": "1.0.0",
+   "message": {
+    "facets": {},
+    "next-cursor": "MTAyNzU2Nzc2NDAwMCwxMC4xMDE2JTJGMDAwOS0yNjE0JTI4ODglMjk4NzA1NC00",
+    "total-results": 527549,
+    "items": [
+     {
+      "DOI": "10.1067/mje.2001.109515",
+      "title": [
+       "Predominant inner-half wall thickening of left ventricle is attenuated in dilated cardiomyopathy: an application of tissue doppler tracking technique"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2001,
+         2
+        ]
+       ]
+      },
+      "URL": "https://doi.org/10.1067/mje.2001.109515",
+      "type": "journal-article",
+      "license": [
+       {
+        "start": {
+         "date-parts": [
+          [
+           2001,
+           2,
+           1
+          ]
+         ],
+         "date-time": "2001-02-01T00:00:00Z",
+         "timestamp": 980985600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+       }
+      ]
+     },
+     {
+      "DOI": "10.1067/mno.2000.102992",
+      "title": [
+       "Recruiting families of color from the inner city: Insights from the recruiters"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2000,
+         9
+        ]
+       ]
+      },
+      "URL": "https://doi.org/10.1067/mno.2000.102992",
+      "type": "journal-article",
+      "license": [
+       {
+        "start": {
+         "date-parts": [
+          [
+           2000,
+           9,
+           1
+          ]
+         ],
+         "date-time": "2000-09-01T00:00:00Z",
+         "timestamp": 967766400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+       }
+      ]
+     },
+     {
+      "DOI": "10.1067/mva.1985.avs0020255",
+      "title": [
+       "The influence of inner wall filamentousness on the performance of small- and large-caliber arterial grafts"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         1985,
+         3
+        ]
+       ]
+      },
+      "URL": "https://doi.org/10.1067/mva.1985.avs0020255",
+      "type": "journal-article",
+      "license": [
+       {
+        "start": {
+         "date-parts": [
+          [
+           1985,
+           3,
+           1
+          ]
+         ],
+         "date-time": "1985-03-01T00:00:00Z",
+         "timestamp": 478483200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+       }
+      ]
+     }
+    ],
+    "items-per-page": 20,
+    "query": {
+     "start-index": 0,
+     "search-terms": "inner speech fMRI"
+    }
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 527549,
+  "first": {
+   "provider": "crossref",
+   "id": "10.1067/mje.2001.109515",
+   "title": "Predominant inner-half wall thickening of left ventricle is attenuated in dilated cardiomyopathy: an application of tissue doppler tracking technique",
+   "url": "https://doi.org/10.1067/mje.2001.109515",
+   "text": "",
+   "kind": "paper",
+   "extra": {
+    "doi": "10.1067/mje.2001.109515",
+    "year": 2001,
+    "type": "journal-article"
+   }
+  }
+ }
+}

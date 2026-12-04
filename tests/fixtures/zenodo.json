@@ -1,0 +1,511 @@
+{
+ "provider": "zenodo",
+ "query": "\"inner speech\"",
+ "responses": [
+  {
+   "hits": {
+    "hits": [
+     {
+      "created": "2024-04-02T11:58:31.571095+00:00",
+      "modified": "2024-05-02T08:47:22.357816+00:00",
+      "id": 10908018,
+      "conceptrecid": "10908017",
+      "doi": "10.5281/zenodo.10908018",
+      "conceptdoi": "10.5281/zenodo.10908017",
+      "doi_url": "https://doi.org/10.5281/zenodo.10908018",
+      "metadata": {
+       "title": "Inner Speech Recognition for Mutism and Speech Disorder Using Brain-Computer Interface",
+       "doi": "10.5281/zenodo.10908018",
+       "publication_date": "2024-04-02",
+       "description": "<p>Four native English speakers, right-handed and healthy individuals participated in collecting EEG-based inner speech data in this study, all of them had no neurological or movement disorders, no hearing loss, and no speech loss.&nbsp; The participants were two males and two females aged 20 to 56 and were named (sub-01) for the first subject (sub-02) for the second subject and so on. A total of 400 recordings sessions were successfully completed, 100 recordings for the command Up, 100 recordings for Down, 100 recordings for the command Left, and 100 recordings for Right.</p>",
+       "access_right": "restricted",
+       "creators": [
+        {
+         "name": "Abdulghani, Mokhles M.",
+         "affiliation": "Jackson State University",
+         "orcid": "0000-0002-1240-7890"
+        },
+        {
+         "name": "Walters, Wilbur L.",
+         "affiliation": "Jackson State University"
+        },
+        {
+         "name": "Abed, Khalid H.",
+         "affiliation": "Jackson State University"
+        }
+       ],
+       "related_identifiers": [
+        {
+         "identifier": "Dataset",
+         "relation": "isOriginalFormOf",
+         "resource_type": "dataset",
+         "scheme": "other"
+        }
+       ],
+       "dates": [
+        {
+         "type": "collected",
+         "description": "EEG dataset for Inner Speech "
+        }
+       ],
+       "resource_type": {
+        "title": "Dataset",
+        "type": "dataset"
+       },
+       "alternate_identifiers": [
+        {
+         "identifier": "DOI soon"
+        }
+       ],
+       "license": {
+        "id": "cc-by-4.0"
+       },
+       "relations": {
+        "version": [
+         {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+           "pid_type": "recid",
+           "pid_value": "10908017"
+          }
+         }
+        ]
+       }
+      },
+      "title": "Inner Speech Recognition for Mutism and Speech Disorder Using Brain-Computer Interface",
+      "links": {
+       "self": "https://zenodo.org/api/records/10908018",
+       "self_html": "https://zenodo.org/records/10908018",
+       "preview_html": "https://zenodo.org/records/10908018?preview=1",
+       "doi": "https://doi.org/10.5281/zenodo.10908018",
+       "self_doi": "https://doi.org/10.5281/zenodo.10908018",
+       "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10908018",
+       "reserve_doi": "https://zenodo.org/api/records/10908018/draft/pids/doi",
+       "parent": "https://zenodo.org/api/records/10908017",
+       "parent_html": "https://zenodo.org/records/10908017",
+       "parent_doi": "https://doi.org/10.5281/zenodo.10908017",
+       "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10908017",
+       "self_iiif_manifest": "https://zenodo.org/api/iiif/record:10908018/manifest",
+       "self_iiif_sequence": "https://zenodo.org/api/iiif/record:10908018/sequence/default",
+       "files": "https://zenodo.org/api/records/10908018/files",
+       "media_files": "https://zenodo.org/api/records/10908018/media-files",
+       "latest": "https://zenodo.org/api/records/10908018/versions/latest",
+       "latest_html": "https://zenodo.org/records/10908018/latest",
+       "versions": "https://zenodo.org/api/records/10908018/versions",
+       "draft": "https://zenodo.org/api/records/10908018/draft",
+       "access_links": "https://zenodo.org/api/records/10908018/access/links",
+       "access_grants": "https://zenodo.org/api/records/10908018/access/grants",
+       "access_users": "https://zenodo.org/api/records/10908018/access/users",
+       "access_request": "https://zenodo.org/api/records/10908018/access/request",
+       "access": "https://zenodo.org/api/records/10908018/access",
+       "communities": "https://zenodo.org/api/records/10908018/communities",
+       "communities-suggestions": "https://zenodo.org/api/records/10908018/communities-suggestions",
+       "request_deletion": "https://zenodo.org/api/records/10908018/request-deletion",
+       "file_modification": "https://zenodo.org/api/records/10908018/file-modification",
+       "quota_increase": "https://zenodo.org/api/records/10908018/quota-increase",
+       "requests": "https://zenodo.org/api/records/10908018/requests"
+      },
+      "updated": "2024-05-02T08:47:22.357816+00:00",
+      "recid": "10908018",
+      "revision": 8,
+      "files": [],
+      "swh": null,
+      "owners": [
+       {
+        "id": "1092244"
+       }
+      ],
+      "status": "published",
+      "stats": {
+       "downloads": 29,
+       "unique_downloads": 22,
+       "views": 399,
+       "unique_views": 327,
+       "version_downloads": 29,
+       "version_unique_downloads": 22,
+       "version_unique_views": 327,
+       "version_views": 399
+      },
+      "state": "done",
+      "submitted": true
+     },
+     {
+      "created": "2026-06-03T08:44:19.689065+00:00",
+      "modified": "2026-09-11T08:54:24.138829+00:00",
+      "id": 20374418,
+      "conceptrecid": "19045056",
+      "doi": "10.5281/zenodo.20374418",
+      "conceptdoi": "10.5281/zenodo.19045056",
+      "doi_url": "https://doi.org/10.5281/zenodo.20374418",
+      "metadata": {
+       "title": "EEG-based brain-computer interface (BCI) dataset for directional word recognition",
+       "doi": "10.5281/zenodo.20374418",
+       "publication_date": "2026-03-16",
+       "description": "<p>This dataset contains multichannel EEG recordings collected during overt and covert (inner) articulation of six spatial-direction words. Data were acquired from 22 neurologically healthy volunteers: 12 native Russian speakers and 10 native Spanish speakers, aged 22&ndash;43 years.</p>\n<p><strong>Recording setup:</strong> Monopolar EEG signals were recorded from 38 electrodes positioned according to the international 10&ndash;10 system, alongside simultaneous EMG recordings in the subset of subjects from the masseter muscle and laryngeal region. Data were acquired using a Neurovisor-BMM-52 (NVX) EEG system at a sampling rate of 500 Hz.</p>\n<p><strong>Experimental task:</strong> Participants performed overt and covert articulation of six directional words: \"up,\" \"down,\" \"left,\" \"right,\" \"forward,\" and \"backward\" (Russian: \u0432\u0432\u0435\u0440\u0445, \u0432\u043d\u0438\u0437, \u0432\u043b\u0435\u0432\u043e, \u0432\u043f\u0440\u0430\u0432\u043e, \u0432\u043f\u0435\u0440\u0451\u0434, \u043d\u0430\u0437\u0430\u0434; Spanish: arriba, abajo, derecha, izquierda, adelante, atr&aacute;s). Each participant produced approximately 110 &plusmn; 20 trials per word across both conditions.</p>\n<p><strong>Dataset contents:</strong></p>\n<ul>\n<li>Raw continuous EEG/EMG recordings in .edf format (38 EEG)</li>\n<li>Preprocessed epoched data in .fif format (MNE Epochs objects, dimensions: trials &times; 38 channels &times; 750 time points)</li>\n<li>Event files in .xlsx format with trial timestamps and condition labels</li>\n<li>Participant metadata in subject_metadata.json (age, native language)</li>\n<li>ANOVA results for spectral power analysis across conditions</li>\n</ul>\n<p><strong>Structure:<br><br></strong>Inner_Speech_Dataset/<br>\u251c\u2500\u2500 README.md<br>\u251c\u2500\u2500 manifest.csv<br>\u251c\u2500\u2500 data_dictionary.md<br>\u251c\u2500\u2500 raw/<br>\u2502 &nbsp; \u251c\u2500\u2500 russian/<br>\u2502 &nbsp; \u2502 &nbsp; \u251c\u2500\u2500 sub1/ ... sub12/<br>\u2502 &nbsp; \u2502 &nbsp; \u2502 &nbsp; \u2514\u2500\u2500 sub1_session.edf<br>\u2502 &nbsp; \u2502 &nbsp; \u2514\u2500\u2500 spanish/<br>\u2502 &nbsp; \u2502 &nbsp; &nbsp; &nbsp; \u251c\u2500\u2500 sub0/ ... sub9/<br>\u2502 &nbsp; \u2502 &nbsp; &nbsp; &nbsp; \u2502 &nbsp; \u2514\u2500\u2500 sub0_session.edf<br>\u251c\u2500\u2500 preprocessed/<br>\u2502 &nbsp; \u251c\u2500\u2500 russian/<br>\u2502 &nbsp; \u2502 &nbsp; \u251c\u2500\u2500 sub1/ ... sub12/<br>\u2502 &nbsp; \u2502 &nbsp; \u2502 &nbsp; \u251c\u2500\u2500 sub1_epochs.fif<br>\u2502 &nbsp; \u2502 &nbsp; \u2502 &nbsp; \u2514\u2500\u2500 sub1_events.xlsx<br>\u2502 &nbsp; \u2502 &nbsp; \u2514\u2500\u2500 spanish/<br>\u2502 &nbsp; \u2502 &nbsp; &nbsp; &nbsp; \u251c\u2500\u2500 sub0/ ... sub9/<br>\u2502 &nbsp; \u2502 &nbsp; &nbsp; &nbsp; \u2502 &nbsp; \u251c\u2500\u2500 sub0_epochs.fif<br>\u2502 &nbsp; \u2502 &nbsp; &nbsp; &nbsp; \u2502 &nbsp; \u2514\u2500\u2500 sub0_events.xlsx<br>\u2514\u2500\u2500 metadata/<br>&nbsp; &nbsp; \u2514\u2500\u2500 subject_metadata.json</p>\n<p><strong>Preprocessing:</strong> Bandpass filtering (1&ndash;70 Hz), 50 Hz notch filter, ICA-based artifact removal.</p>\n<p><strong>Ethics:</strong> The study was approved by the Committee of Bioethics of Southern Federal University (Report No. 3, Application No. 7, dated September 9, 2022). A consent waiver for open data sharing was granted, confirming that individual participant consent is not required as the dataset contains no direct identifiers.</p>\n<p><strong>Potential applications:</strong> Development and benchmarking of BCI algorithms based on inner speech, cross-linguistic EEG analysis, neurolinguistic research, real-time neurocommunication systems.</p>\n<p><strong>Associated publication:</strong> Kostulin, D.V., Shaposhnikov, P.D., Ekizyan, A. et al. EEG-based brain-computer interface (BCI) dataset for directional word recognition. Scientific Data 13, 1195 (2026). https://doi.org/10.1038/s41597-026-07809-9 If you use this dataset, please cite the paper above.</p>",
+       "access_right": "open",
+       "creators": [
+        {
+         "name": "Kostulin, Denis",
+         "affiliation": "Southern Federal University",
+         "orcid": "0009-0008-7147-551X"
+        },
+        {
+         "name": "Shaposhnikov, Pavel",
+         "affiliation": "Southern Federal University",
+         "orcid": "0000-0002-2055-2502"
+        },
+        {
+         "name": "Shevchenko, Irina",
+         "affiliation": "\u042e\u0436\u043d\u044b\u0439 \u0424\u0435\u0434\u0435\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0423\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442",
+         "orcid": "0000-0002-0619-4585"
+        }
+       ],
+       "keywords": [
+        "EEG",
+        "Inner speech"
+       ],
+       "related_identifiers": [
+        {
+         "identifier": "10.1038/s41597-026-07809-9",
+         "relation": "isDescribedBy",
+         "resource_type": "publication-article",
+         "scheme": "doi"
+        },
+        {
+         "identifier": "https://github.com/AvedikEkiz/inner-speech-bci",
+         "relation": "isSupplementedBy",
+         "resource_type": "software",
+         "scheme": "url"
+        }
+       ],
+       "resource_type": {
+        "title": "Dataset",
+        "type": "dataset"
+       },
+       "license": {
+        "id": "cc-by-4.0"
+       },
+       "relations": {
+        "version": [
+         {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+           "pid_type": "recid",
+           "pid_value": "19045056"
+          }
+         }
+        ]
+       }
+      },
+      "title": "EEG-based brain-computer interface (BCI) dataset for directional word recognition",
+      "links": {
+       "self": "https://zenodo.org/api/records/20374418",
+       "self_html": "https://zenodo.org/records/20374418",
+       "preview_html": "https://zenodo.org/records/20374418?preview=1",
+       "doi": "https://doi.org/10.5281/zenodo.20374418",
+       "self_doi": "https://doi.org/10.5281/zenodo.20374418",
+       "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20374418",
+       "reserve_doi": "https://zenodo.org/api/records/20374418/draft/pids/doi",
+       "parent": "https://zenodo.org/api/records/19045056",
+       "parent_html": "https://zenodo.org/records/19045056",
+       "parent_doi": "https://doi.org/10.5281/zenodo.19045056",
+       "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19045056",
+       "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20374418/manifest",
+       "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20374418/sequence/default",
+       "files": "https://zenodo.org/api/records/20374418/files",
+       "media_files": "https://zenodo.org/api/records/20374418/media-files",
+       "latest": "https://zenodo.org/api/records/20374418/versions/latest",
+       "latest_html": "https://zenodo.org/records/20374418/latest",
+       "versions": "https://zenodo.org/api/records/20374418/versions",
+       "draft": "https://zenodo.org/api/records/20374418/draft",
+       "access_links": "https://zenodo.org/api/records/20374418/access/links",
+       "access_grants": "https://zenodo.org/api/records/20374418/access/grants",
+       "access_users": "https://zenodo.org/api/records/20374418/access/users",
+       "access_request": "https://zenodo.org/api/records/20374418/access/request",
+       "access": "https://zenodo.org/api/records/20374418/access",
+       "communities": "https://zenodo.org/api/records/20374418/communities",
+       "communities-suggestions": "https://zenodo.org/api/records/20374418/communities-suggestions",
+       "request_deletion": "https://zenodo.org/api/records/20374418/request-deletion",
+       "file_modification": "https://zenodo.org/api/records/20374418/file-modification",
+       "quota_increase": "https://zenodo.org/api/records/20374418/quota-increase",
+       "requests": "https://zenodo.org/api/records/20374418/requests"
+      },
+      "updated": "2026-09-11T08:54:24.138829+00:00",
+      "recid": "20374418",
+      "revision": 6,
+      "files": [
+       {
+        "id": "238f6867-54d3-4d6d-86ce-7a84b831b04f",
+        "key": "Inner Speech Dataset.zip",
+        "size": 4972969427,
+        "checksum": "md5:5ce82e9b48fd441b136eea141c45f769",
+        "links": {
+         "self": "https://zenodo.org/api/records/20374418/files/Inner%20Speech%20Dataset.zip/content"
+        }
+       }
+      ],
+      "swh": null,
+      "owners": [
+       {
+        "id": "1343068"
+       }
+      ],
+      "status": "published",
+      "stats": {
+       "downloads": 1472,
+       "unique_downloads": 410,
+       "views": 1060,
+       "unique_views": 970,
+       "version_downloads": 1440,
+       "version_unique_downloads": 392,
+       "version_unique_views": 829,
+       "version_views": 911
+      },
+      "state": "done",
+      "submitted": true
+     },
+     {
+      "created": "2025-01-16T14:03:18.875225+00:00",
+      "modified": "2025-01-16T14:03:19.063086+00:00",
+      "id": 14673527,
+      "conceptrecid": "14673526",
+      "doi": "10.5281/zenodo.14673527",
+      "conceptdoi": "10.5281/zenodo.14673526",
+      "doi_url": "https://doi.org/10.5281/zenodo.14673527",
+      "metadata": {
+       "title": "Inner speech in post-stroke motor aphasia",
+       "doi": "10.5281/zenodo.14673527",
+       "publication_date": "2017",
+       "description": "<p><strong>Abstract</strong><br>The goal of the present study was to determine whether&nbsp;chronic post-stroke patients with motor aphasia have impaired&nbsp;inner speech abilities and whether they use inner speech in&nbsp;everyday life. To answer these questions, we recruited eight&nbsp;chronic post-stroke aphasic patients and 13 cognitively&nbsp;healthy adults who underwent testing on a range of evaluative tests and four experiments specifically designed for&nbsp;the purposes of this study. The experimental results suggest&nbsp;that post-stroke patients with motor aphasia have impaired&nbsp;inner speech. However, patients&rsquo; subjective reports indicate&nbsp;that they use various types of inner speech, despite the<br>observed deficit. Taken together, our data suggest that&nbsp;impairment of certain aspects of inner speech may still allow&nbsp;a degree of use of other aspects of inner speech, emphasizing&nbsp;a need to extend research on inner speech in aphasia to the&nbsp;variety of its forms.</p>",
+       "access_right": "restricted",
+       "creators": [
+        {
+         "name": "Kljajevic, Vanja",
+         "affiliation": "Ikerbasque",
+         "orcid": "0009-0009-3565-7081"
+        },
+        {
+         "name": "Ugarte G\u00f3mez, Estibaliz",
+         "affiliation": "Asociaci\u00f3n de traumatismo cr\u00e1neo-encef\u00e1lico y da\u00f1o cerebral adquirido de \u00c1lava (ATECE), Vitoria, Spain"
+        },
+        {
+         "name": "L\u00f3pez, Cristina",
+         "affiliation": "Asociaci\u00f3n de traumatismo cr\u00e1neo-encef\u00e1lico y da\u00f1o cerebral adquirido de \u00c1lava (ATECE), Vitoria, Spain"
+        }
+       ],
+       "resource_type": {
+        "title": "Dataset",
+        "type": "dataset"
+       },
+       "imprint": {
+        "place": "London, UK",
+        "isbn": "9780991196760"
+       },
+       "alternate_identifiers": [
+        {
+         "identifier": "978-0-9911967-6-0"
+        }
+       ],
+       "license": {
+        "id": "cc-by-4.0"
+       },
+       "relations": {
+        "version": [
+         {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+           "pid_type": "recid",
+           "pid_value": "14673526"
+          }
+         }
+        ]
+       }
+      },
+      "title": "Inner speech in post-stroke motor aphasia",
+      "links": {
+       "self": "https://zenodo.org/api/records/14673527",
+       "self_html": "https://zenodo.org/records/14673527",
+       "preview_html": "https://zenodo.org/records/14673527?preview=1",
+       "doi": "https://doi.org/10.5281/zenodo.14673527",
+       "self_doi": "https://doi.org/10.5281/zenodo.14673527",
+       "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14673527",
+       "reserve_doi": "https://zenodo.org/api/records/14673527/draft/pids/doi",
+       "parent": "https://zenodo.org/api/records/14673526",
+       "parent_html": "https://zenodo.org/records/14673526",
+       "parent_doi": "https://doi.org/10.5281/zenodo.14673526",
+       "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14673526",
+       "self_iiif_manifest": "https://zenodo.org/api/iiif/record:14673527/manifest",
+       "self_iiif_sequence": "https://zenodo.org/api/iiif/record:14673527/sequence/default",
+       "files": "https://zenodo.org/api/records/14673527/files",
+       "media_files": "https://zenodo.org/api/records/14673527/media-files",
+       "latest": "https://zenodo.org/api/records/14673527/versions/latest",
+       "latest_html": "https://zenodo.org/records/14673527/latest",
+       "versions": "https://zenodo.org/api/records/14673527/versions",
+       "draft": "https://zenodo.org/api/records/14673527/draft",
+       "access_links": "https://zenodo.org/api/records/14673527/access/links",
+       "access_grants": "https://zenodo.org/api/records/14673527/access/grants",
+       "access_users": "https://zenodo.org/api/records/14673527/access/users",
+       "access_request": "https://zenodo.org/api/records/14673527/access/request",
+       "access": "https://zenodo.org/api/records/14673527/access",
+       "communities": "https://zenodo.org/api/records/14673527/communities",
+       "communities-suggestions": "https://zenodo.org/api/records/14673527/communities-suggestions",
+       "request_deletion": "https://zenodo.org/api/records/14673527/request-deletion",
+       "file_modification": "https://zenodo.org/api/records/14673527/file-modification",
+       "quota_increase": "https://zenodo.org/api/records/14673527/quota-increase",
+       "requests": "https://zenodo.org/api/records/14673527/requests"
+      },
+      "updated": "2025-01-16T14:03:19.063086+00:00",
+      "recid": "14673527",
+      "revision": 3,
+      "files": [],
+      "swh": null,
+      "owners": [
+       {
+        "id": "1248022"
+       }
+      ],
+      "status": "published",
+      "stats": {
+       "downloads": 3,
+       "unique_downloads": 2,
+       "views": 184,
+       "unique_views": 177,
+       "version_downloads": 3,
+       "version_unique_downloads": 2,
+       "version_unique_views": 177,
+       "version_views": 184
+      },
+      "state": "done",
+      "submitted": true
+     }
+    ],
+    "total": 12
+   },
+   "aggregations": {
+    "publication_date": {
+     "buckets": [
+      {
+       "key": "2017",
+       "doc_count": 1,
+       "label": "2017",
+       "is_selected": false
+      },
+      {
+       "key": "2018",
+       "doc_count": 0,
+       "label": "2018",
+       "is_selected": false
+      },
+      {
+       "key": "2019",
+       "doc_count": 0,
+       "label": "2019",
+       "is_selected": false
+      }
+     ],
+     "label": "Publication date"
+    },
+    "access_status": {
+     "buckets": [
+      {
+       "key": "open",
+       "doc_count": 9,
+       "label": "Open",
+       "is_selected": false
+      },
+      {
+       "key": "restricted",
+       "doc_count": 3,
+       "label": "Restricted",
+       "is_selected": false
+      }
+     ],
+     "label": "Access status"
+    },
+    "resource_type": {
+     "buckets": [
+      {
+       "key": "dataset",
+       "doc_count": 12,
+       "label": "Dataset",
+       "is_selected": false,
+       "inner": {
+        "buckets": []
+       }
+      }
+     ],
+     "label": "Resource types"
+    },
+    "subject": {
+     "buckets": [
+      {
+       "key": "EEG",
+       "doc_count": 3,
+       "label": "EEG",
+       "is_selected": false
+      },
+      {
+       "key": "inner speech",
+       "doc_count": 2,
+       "label": "inner speech",
+       "is_selected": false
+      },
+      {
+       "key": "Arabic language, writing, written communication, writing techniques, psycholinguistics, inner speech, graphic skills, written communication competence, gradual instruction.",
+       "doc_count": 1,
+       "label": "Arabic language, writing, written communication, writing techniques, psycholinguistics, inner speech, graphic skills, written communication competence, gradual instruction.",
+       "is_selected": false
+      }
+     ],
+     "label": "Subjects"
+    },
+    "file_type": {
+     "buckets": [
+      {
+       "key": "pdf",
+       "doc_count": 6,
+       "label": "PDF",
+       "is_selected": false
+      },
+      {
+       "key": "zip",
+       "doc_count": 2,
+       "label": "ZIP",
+       "is_selected": false
+      },
+      {
+       "key": "bin",
+       "doc_count": 1,
+       "label": "BIN",
+       "is_selected": false
+      }
+     ],
+     "label": "File type"
+    }
+   },
+   "links": {
+    "self": "https://zenodo.org/api/records?page=1&q=%22inner+speech%22&size=25&sort=bestmatch&type=dataset"
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 12,
+  "first": {
+   "provider": "zenodo",
+   "id": "10.5281/zenodo.10908018",
+   "title": "Inner Speech Recognition for Mutism and Speech Disorder Using Brain-Computer Interface",
+   "url": "https://zenodo.org/records/10908018",
+   "text": "Four native English speakers, right-handed and healthy individuals participated in collecting EEG-based inner speech data in this study, all of them had no neurological or movement disorders, no hearing loss, and no speech loss.&nbsp; The participants were two males and two females aged 20 to 56 and were named (sub-01) for the first subject (sub-02) for the second subject and so on. A total of 400 recordings sessions were successfully completed, 100 recordings for the command Up, 100 recordings for Down, 100 recordings for the command Left, and 100 recordings for Right. ",
+   "kind": "dataset",
+   "extra": {
+    "created": "2024-04-02T11:58:31.571095+00:00",
+    "resource_type": "dataset"
+   }
+  }
+ }
+}

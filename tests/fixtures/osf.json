@@ -1,0 +1,916 @@
+{
+ "provider": "osf",
+ "query": "inner speech",
+ "responses": [
+  {
+   "data": [
+    {
+     "id": "kmzbq",
+     "type": "nodes",
+     "attributes": {
+      "title": "Inner Speech in Semantic Representation: Evidence from Individual and Interactive Concept Definition Task",
+      "description": "",
+      "category": "project",
+      "custom_citation": null,
+      "date_created": "2026-11-10T19:22:55.914283",
+      "date_modified": "2026-11-26T18:16:52.559275",
+      "registration": false,
+      "preprint": false,
+      "fork": false,
+      "collection": false,
+      "tags": [],
+      "access_requests_enabled": true,
+      "node_license": null,
+      "analytics_key": "",
+      "current_user_can_comment": false,
+      "current_user_permissions": [
+       "read"
+      ],
+      "current_user_is_contributor": false,
+      "current_user_is_contributor_or_group_member": false,
+      "wiki_enabled": true,
+      "public": true,
+      "subjects": []
+     },
+     "relationships": {
+      "children": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/children/",
+         "meta": {}
+        }
+       }
+      },
+      "collected_in": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/collections/",
+         "meta": {}
+        }
+       }
+      },
+      "comments": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/comments/?filter%5Btarget%5D=kmzbq",
+         "meta": {}
+        }
+       }
+      },
+      "contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "bibliographic_contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/bibliographic_contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "implicit_contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/implicit_contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "files": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/files/",
+         "meta": {}
+        }
+       }
+      },
+      "settings": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/settings/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "kmzbq",
+        "type": "node-setting"
+       }
+      },
+      "wikis": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/wikis/",
+         "meta": {}
+        }
+       }
+      },
+      "forks": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/forks/",
+         "meta": {}
+        }
+       }
+      },
+      "node_links": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/node_links/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_by_nodes": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/linked_by_nodes/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_by_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/linked_by_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "identifiers": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/identifiers/",
+         "meta": {}
+        }
+       }
+      },
+      "affiliated_institutions": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/institutions/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/relationships/institutions/",
+         "meta": {}
+        }
+       }
+      },
+      "draft_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/draft_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "region": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/regions/de-1/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "de-1",
+        "type": "regions"
+       }
+      },
+      "root": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "kmzbq",
+        "type": "nodes"
+       }
+      },
+      "logs": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/logs/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_nodes": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/linked_nodes/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/relationships/linked_nodes/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/linked_registrations/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/relationships/linked_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "view_only_links": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/view_only_links/",
+         "meta": {}
+        }
+       }
+      },
+      "citation": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/citation/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "kmzbq",
+        "type": "citation"
+       }
+      },
+      "preprints": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/preprints/",
+         "meta": {}
+        }
+       }
+      },
+      "storage": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/storage/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "kmzbq",
+        "type": "node-storage"
+       }
+      },
+      "cedar_metadata_records": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/kmzbq/cedar_metadata_records/",
+         "meta": {}
+        }
+       }
+      },
+      "subjects_acceptable": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/subjects/",
+         "meta": {}
+        }
+       }
+      }
+     },
+     "links": {
+      "html": "https://osf.io/kmzbq/",
+      "self": "https://api.osf.io/v2/nodes/kmzbq/",
+      "iri": "https://osf.io/kmzbq"
+     }
+    },
+    {
+     "id": "u3vma",
+     "type": "nodes",
+     "attributes": {
+      "title": "Effects of Images and Words on Inner Speech in Young University Students with Depressive Symptoms",
+      "description": "",
+      "category": "project",
+      "custom_citation": null,
+      "date_created": "2026-06-25T17:40:40.480513",
+      "date_modified": "2026-11-25T03:26:07.293364",
+      "registration": false,
+      "preprint": false,
+      "fork": false,
+      "collection": false,
+      "tags": [],
+      "access_requests_enabled": true,
+      "node_license": null,
+      "analytics_key": "",
+      "current_user_can_comment": false,
+      "current_user_permissions": [
+       "read"
+      ],
+      "current_user_is_contributor": false,
+      "current_user_is_contributor_or_group_member": false,
+      "wiki_enabled": true,
+      "public": true,
+      "subjects": []
+     },
+     "relationships": {
+      "children": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/children/",
+         "meta": {}
+        }
+       }
+      },
+      "collected_in": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/collections/",
+         "meta": {}
+        }
+       }
+      },
+      "comments": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/comments/?filter%5Btarget%5D=u3vma",
+         "meta": {}
+        }
+       }
+      },
+      "contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "bibliographic_contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/bibliographic_contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "implicit_contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/implicit_contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "files": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/files/",
+         "meta": {}
+        }
+       }
+      },
+      "settings": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/settings/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "u3vma",
+        "type": "node-setting"
+       }
+      },
+      "wikis": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/wikis/",
+         "meta": {}
+        }
+       }
+      },
+      "forks": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/forks/",
+         "meta": {}
+        }
+       }
+      },
+      "node_links": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/node_links/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_by_nodes": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/linked_by_nodes/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_by_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/linked_by_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "identifiers": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/identifiers/",
+         "meta": {}
+        }
+       }
+      },
+      "affiliated_institutions": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/institutions/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/relationships/institutions/",
+         "meta": {}
+        }
+       }
+      },
+      "draft_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/draft_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "region": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/regions/us/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "us",
+        "type": "regions"
+       }
+      },
+      "root": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "u3vma",
+        "type": "nodes"
+       }
+      },
+      "logs": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/logs/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_nodes": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/linked_nodes/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/relationships/linked_nodes/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/linked_registrations/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/relationships/linked_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "view_only_links": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/view_only_links/",
+         "meta": {}
+        }
+       }
+      },
+      "citation": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/citation/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "u3vma",
+        "type": "citation"
+       }
+      },
+      "preprints": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/preprints/",
+         "meta": {}
+        }
+       }
+      },
+      "storage": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/storage/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "u3vma",
+        "type": "node-storage"
+       }
+      },
+      "cedar_metadata_records": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/u3vma/cedar_metadata_records/",
+         "meta": {}
+        }
+       }
+      },
+      "subjects_acceptable": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/subjects/",
+         "meta": {}
+        }
+       }
+      }
+     },
+     "links": {
+      "html": "https://osf.io/u3vma/",
+      "self": "https://api.osf.io/v2/nodes/u3vma/",
+      "iri": "https://osf.io/u3vma"
+     }
+    },
+    {
+     "id": "h97za",
+     "type": "nodes",
+     "attributes": {
+      "title": "Inner Speech in Semantic Representation: Evidence from Two Individual Semantic Tasks",
+      "description": "",
+      "category": "project",
+      "custom_citation": null,
+      "date_created": "2026-11-10T19:22:13.129743",
+      "date_modified": "2026-11-20T20:17:01.494385",
+      "registration": false,
+      "preprint": false,
+      "fork": false,
+      "collection": false,
+      "tags": [],
+      "access_requests_enabled": true,
+      "node_license": null,
+      "analytics_key": "",
+      "current_user_can_comment": false,
+      "current_user_permissions": [
+       "read"
+      ],
+      "current_user_is_contributor": false,
+      "current_user_is_contributor_or_group_member": false,
+      "wiki_enabled": true,
+      "public": true,
+      "subjects": []
+     },
+     "relationships": {
+      "children": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/children/",
+         "meta": {}
+        }
+       }
+      },
+      "collected_in": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/collections/",
+         "meta": {}
+        }
+       }
+      },
+      "comments": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/comments/?filter%5Btarget%5D=h97za",
+         "meta": {}
+        }
+       }
+      },
+      "contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "bibliographic_contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/bibliographic_contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "implicit_contributors": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/implicit_contributors/",
+         "meta": {}
+        }
+       }
+      },
+      "files": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/files/",
+         "meta": {}
+        }
+       }
+      },
+      "settings": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/settings/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "h97za",
+        "type": "node-setting"
+       }
+      },
+      "wikis": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/wikis/",
+         "meta": {}
+        }
+       }
+      },
+      "forks": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/forks/",
+         "meta": {}
+        }
+       }
+      },
+      "node_links": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/node_links/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_by_nodes": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/linked_by_nodes/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_by_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/linked_by_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "identifiers": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/identifiers/",
+         "meta": {}
+        }
+       }
+      },
+      "affiliated_institutions": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/institutions/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/h97za/relationships/institutions/",
+         "meta": {}
+        }
+       }
+      },
+      "draft_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/draft_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "region": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/regions/de-1/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "de-1",
+        "type": "regions"
+       }
+      },
+      "root": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "h97za",
+        "type": "nodes"
+       }
+      },
+      "logs": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/logs/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_nodes": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/linked_nodes/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/h97za/relationships/linked_nodes/",
+         "meta": {}
+        }
+       }
+      },
+      "linked_registrations": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/linked_registrations/",
+         "meta": {}
+        },
+        "self": {
+         "href": "https://api.osf.io/v2/nodes/h97za/relationships/linked_registrations/",
+         "meta": {}
+        }
+       }
+      },
+      "view_only_links": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/view_only_links/",
+         "meta": {}
+        }
+       }
+      },
+      "citation": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/citation/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "h97za",
+        "type": "citation"
+       }
+      },
+      "preprints": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/preprints/",
+         "meta": {}
+        }
+       }
+      },
+      "storage": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/storage/",
+         "meta": {}
+        }
+       },
+       "data": {
+        "id": "h97za",
+        "type": "node-storage"
+       }
+      },
+      "cedar_metadata_records": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/nodes/h97za/cedar_metadata_records/",
+         "meta": {}
+        }
+       }
+      },
+      "subjects_acceptable": {
+       "links": {
+        "related": {
+         "href": "https://api.osf.io/v2/subjects/",
+         "meta": {}
+        }
+       }
+      }
+     },
+     "links": {
+      "html": "https://osf.io/h97za/",
+      "self": "https://api.osf.io/v2/nodes/h97za/",
+      "iri": "https://osf.io/h97za"
+     }
+    }
+   ],
+   "links": {
+    "first": null,
+    "last": null,
+    "prev": null,
+    "next": null,
+    "meta": {
+     "total": 55,
+     "per_page": 100
+    }
+   },
+   "meta": {
+    "version": "2.0"
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 55,
+  "first": {
+   "provider": "osf",
+   "id": "kmzbq",
+   "title": "Inner Speech in Semantic Representation: Evidence from Individual and Interactive Concept Definition Task",
+   "url": "https://osf.io/kmzbq",
+   "text": "",
+   "kind": "dataset",
+   "extra": {
+    "category": "project",
+    "created": "2026-11-10T19:22:55.914283"
+   }
+  }
+ }
+}

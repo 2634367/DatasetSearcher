@@ -1,0 +1,179 @@
+{
+ "provider": "dryad",
+ "query": "\"inner speech\"",
+ "responses": [
+  {
+   "_links": {
+    "self": {
+     "href": "/api/v2/search?q=%22inner+speech%22&per_page=100&page=1"
+    },
+    "first": {
+     "href": "/api/v2/search?per_page=100&q=%22inner+speech%22"
+    },
+    "last": {
+     "href": "/api/v2/search?page=1&per_page=100&q=%22inner+speech%22"
+    }
+   },
+   "count": 1,
+   "total": 1,
+   "_embedded": {
+    "stash:datasets": [
+     {
+      "_links": {
+       "self": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.gf1vhhn1j"
+       },
+       "stash:versions": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.gf1vhhn1j/versions"
+       },
+       "stash:version": {
+        "href": "/api/v2/versions/379376"
+       },
+       "stash:download": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.gf1vhhn1j/download"
+       },
+       "curies": [
+        {
+         "name": "stash",
+         "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+         "templated": "true"
+        }
+       ]
+      },
+      "identifier": "doi:10.5061/dryad.gf1vhhn1j",
+      "id": 162956,
+      "storageSize": 10798645685,
+      "relatedPublicationISSN": "0092-8674",
+      "title": "Inner speech in motor cortex and implications for speech neuroprostheses",
+      "authors": [
+       {
+        "firstName": "Erin",
+        "lastName": "Kunz",
+        "email": "ekunz@stanford.edu",
+        "affiliation": "Stanford University",
+        "affiliationROR": "https://ror.org/00f54p054",
+        "affiliations": [
+         {
+          "organization": "Stanford University",
+          "identifier": "https://ror.org/00f54p054"
+         }
+        ],
+        "orcid": "0009-0003-5246-6937",
+        "order": 0
+       },
+       {
+        "firstName": "Benyamin",
+        "lastName": "Abramovich Krasa",
+        "email": "benmk@stanford.edu",
+        "affiliation": "Stanford University",
+        "affiliationROR": "https://ror.org/00f54p054",
+        "affiliations": [
+         {
+          "organization": "Stanford University",
+          "identifier": "https://ror.org/00f54p054"
+         }
+        ],
+        "orcid": "0000-0001-8539-5096",
+        "order": 1
+       },
+       {
+        "firstName": "Foram",
+        "lastName": "Kamdar",
+        "email": "fkamdar@stanford.edu",
+        "affiliation": "Stanford University",
+        "affiliationROR": "https://ror.org/00f54p054",
+        "affiliations": [
+         {
+          "organization": "Stanford University",
+          "identifier": "https://ror.org/00f54p054"
+         }
+        ],
+        "orcid": "0009-0000-2734-3247",
+        "order": 2
+       }
+      ],
+      "abstract": "<p>Speech brain-computer interfaces (BCIs) show promise in restoring communication to people with paralysis, but have also prompted discussions regarding their potential to decode private inner speech. Separately, inner speech may be a way to bypass the current approach of requiring speech BCI users to physically attempt speech, which is fatiguing and can slow communication. Using multi-unit recordings from four participants, we found that inner speech is robustly represented in motor cortex, and that imagined sentences can be decoded in real-time. The representation of inner speech was highly correlated with attempted speech, though we also identified a neural \u201cmotor-intent\u201d dimension that differentiates the two. We investigated the possibility of decoding private inner speech and found that some aspects of free-form inner speech could be decoded during sequence recall and counting tasks. Finally, we demonstrate high-fidelity strategies that prevent speech BCIs from unintentionally decoding private inner speech.</p>",
+      "funders": [
+       {
+        "organization": "Howard Hughes Medical Institute",
+        "identifierType": "ror",
+        "identifier": "https://ror.org/006w34k90",
+        "awardNumber": "",
+        "awardDescription": "",
+        "order": 0
+       },
+       {
+        "organization": "Military Health System",
+        "identifierType": "ror",
+        "identifier": "https://ror.org/03b7pda13",
+        "awardNumber": "AL220043",
+        "awardDescription": "",
+        "order": 1
+       },
+       {
+        "organization": "National Institute on Deafness and Other Communication Disorders",
+        "identifierType": "ror",
+        "identifier": "https://ror.org/04mhx6838",
+        "awardNumber": "NIH 1DP2DC021055",
+        "awardDescription": "",
+        "awardTitle": "",
+        "order": 2
+       }
+      ],
+      "keywords": [
+       "Neuroscience",
+       "Speech",
+       "Prosthetics"
+      ],
+      "fieldOfScience": "Medical biotechnology",
+      "hsiStatement": "Data is anonymized and referenced by a subject code alone (participants T12,T15,T16,T17). Informed consent for data sharing was obtained.",
+      "relatedWorks": [
+       {
+        "relationship": "preprint",
+        "identifierType": "DOI",
+        "identifier": "https://doi.org/10.1101/2024.10.04.616375"
+       },
+       {
+        "relationship": "primary_article",
+        "identifierType": "DOI",
+        "identifier": "https://doi.org/10.1016/j.cell.2025.06.015"
+       }
+      ],
+      "versionNumber": 2,
+      "versionStatus": "submitted",
+      "curationStatus": "Published",
+      "versionChanges": "files_changed",
+      "publicationDate": "2025-07-30",
+      "lastModificationDate": "2025-07-30",
+      "visibility": "public",
+      "sharingLink": "http://datadryad.org/dataset/doi:10.5061/dryad.gf1vhhn1j",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "metrics": {
+       "views": 792,
+       "downloads": 299,
+       "citations": 2
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "expect": {
+  "n": 1,
+  "next_is_none": true,
+  "total": 1,
+  "first": {
+   "provider": "dryad",
+   "id": "10.5061/dryad.gf1vhhn1j",
+   "title": "Inner speech in motor cortex and implications for speech neuroprostheses",
+   "url": "https://doi.org/10.5061/dryad.gf1vhhn1j",
+   "text": "Speech brain-computer interfaces (BCIs) show promise in restoring communication to people with paralysis, but have also prompted discussions regarding their potential to decode private inner speech. Separately, inner speech may be a way to bypass the current approach of requiring speech BCI users to physically attempt speech, which is fatiguing and can slow communication. Using multi-unit recordings from four participants, we found that inner speech is robustly represented in motor cortex, and that imagined sentences can be decoded in real-time. The representation of inner speech was highly correlated with attempted speech, though we also identified a neural \u201cmotor-intent\u201d dimension that differentiates the two. We investigated the possibility of decoding private inner speech and found that some aspects of free-form inner speech could be decoded during sequence recall and counting tasks. Finally, we demonstrate high-fidelity strategies that prevent speech BCIs from unintentionally decoding private inner speech. Neuroscience Speech Prosthetics",
+   "kind": "dataset",
+   "extra": {
+    "doi": "10.5061/dryad.gf1vhhn1j",
+    "published": "2025-07-30",
+    "authors": 3
+   }
+  }
+ }
+}

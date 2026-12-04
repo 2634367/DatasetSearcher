@@ -1,0 +1,335 @@
+{
+ "provider": "ebrains",
+ "query": "brain",
+ "responses": [
+  {
+   "hits": [
+    {
+     "badges": [
+      "isTrending",
+      "isFollowingStandards",
+      "isUsingOthers"
+     ],
+     "highlightColor": null,
+     "id": "67eea200-0033-4bae-8dde-9d9f2ed463af",
+     "type": "Dataset version",
+     "category": "Dataset",
+     "title": "MOBILE: Multimodal Whole Brain Imaging in Epilepsy (v1.1)",
+     "fields": {
+      "releasedAt": {
+       "value": "2026-07-10"
+      },
+      "accessibility": {
+       "value": "controlled access"
+      },
+      "custodians": [
+       {
+        "reference": "ef8de548-930e-49b7-9bc5-01e3cbc31a89",
+        "value": "Guye, M."
+       }
+      ],
+      "description": {
+       "value": "Multimodal Whole Brain Imaging in Epilepsy (MOBILE) is a multimodal dataset from 30 drug-resistant focal epilepsy (DRFE) patients and 32 age-matched healthy controls, probing brain structure and function at multiple scales using invasive and non-invasive electrophysiology and imaging measures. In patients it assembles raw and processed data from: fluorodeoxyglucose positron emission tomography (18F-FDG-PET), simultaneous electroencephalography-magnetoencephalography (EEG-MEG), stereotactic-electroencephalography (SEEG) recordings of seizures, interictal awake resting state and sleep alongside post-implantation computed tomography (CT) scan with SEEG electrodes, high-resolution proton magnetic resonance imaging (MRI) at 3T and 7T, magnetic resonance spectroscopy imaging (MRSI) at 3T, and sodium MRI at 7T. Patients who had surgery also underwent a post-surgical 3T MRI. In control participants it assembles raw and processed data from: simultaneous EEG-MEG, high-resolution proton MRI at 3T and 7T, sodium MRI at 7T, phosphorous MRI at 7T, and simultaneous EEG and functional MRI acquisition (EEG-fMRI) at 7T. Data across these various modalities were acquired for each control participant whenever feasible.\n\nThe 7T proton MRI protocol across the patients and controls includes anatomical T1 weighted (T1w) and T2 weighted (T2w), diffusion (dMRI), and resting state functional (rsfMRI) data. The 3T MRI proton protocol includes anatomical T1w, dMRI, and either MRSI for the patients or rsfMRI acquisitions for controls. The 3T post-surgical MRI proton protocol includes an anatomical T1w acquisition. The control cohort underwent additional 7T phosphorous imaging and simultaneous 7T EEG-fMRI.\n\nThe 7T MOBILE database thus includes 3D quantitative information probing: \n1. Ion homeostasis assessed by sodium concentrations (7T sodium MRI)\n2. Metabolism assessed by glucose metabolic rate (18F-FDG-PET), N acetyl-aspartate (NAA), total creatine, myo-Inositol, and choline compounds concentrations (3T MRSI), ATP concentration (7T phosphorous MRSI)\n3. Neuronal activity assessed by local field potentials (LFPs) and magnetic field recordings (SEEG, EEG-MEG)\n4. Hemodynamic activity assessed by blood oxygen level dependent (BOLD) signal recording (3T and 7T rsfMRI), and simultaneous hemodynamic BOLD and neuronal activity (7T EEG-fMRI)\n5. Structural integrity and organization assessed by structural imaging and tractography (T1w, T2w, and dMRI at 3T and 7T)."
+      }
+     },
+     "group": "public",
+     "tags": {
+      "data": [
+       "18F-Fluorodeoxyglucose",
+       "brain function",
+       "brain structure"
+      ],
+      "total": 31,
+      "size": 15,
+      "from": 0
+     }
+    },
+    {
+     "badges": [
+      "isTrending",
+      "Dataset;#71555A"
+     ],
+     "highlightColor": null,
+     "id": "7203adc5-5e90-485d-930d-2f6f3f2b9bb2",
+     "type": "Dataset version",
+     "category": "Dataset",
+     "title": "Virtual Epileptic Patient Cohort (v2.0)",
+     "fields": {
+      "releasedAt": {
+       "value": "2025-05-16"
+      },
+      "accessibility": {
+       "value": "free access"
+      },
+      "custodians": [
+       {
+        "reference": "045f846f-f010-4db8-97b9-b95b20970bf2",
+        "value": "Jirsa, V."
+       }
+      ],
+      "description": {
+       "value": "The virtual epileptic patient cohort is derived from a dataset of 30 drug-resistant epilepsy patients from La Timone hospital in Marseille, France. These patients have undergone invasive SEEG electrode implantation to record seizure activity. This dataset contains simulated SEEG recordings of spontaneous seizures, stimulation-induced seizures and interictal activity with spikes. In addition, patient-specific information including whole-brain connectivity, reconstructed SEEG electrode implantation and epileptogenic zone hypothesis are provided. The patient\u2019s epileptogenic zone (EZ) hypothesis is used to parametrize their whole-brain model used for simulating epileptic brain activity. The purpose of this virtual cohort containing ground truth epileptogenic zone information is for facilitating evaluation of diagnostic data analysis methods in clinical epilepsy research. \nWe used The Virtual Brain platform to implement personalized brain models by integrating T1-MRI, diffusion-weighted MRI and CT-scans. For each brain model, the EZ was set using the clinical hypothesis in one scenario and the Virtual Epileptic Patient pipeline\u2019s estimation of EZ in another scenario. We then ran simulations and validated the synthetic SEEG data against the empirical SEEG recordings by comparing for each electrode the seizure\u2019s spatial and temporal propagation, the stimulation response and the interictal spike distribution. This dataset is BIDS-iEEG compatible, and the code used to generate it is available here: [https://github.com/BalanceKey/virtual_epilepsy_patient_cohort](https://github.com/BalanceKey/virtual_epilepsy_patient_cohort)."
+      }
+     },
+     "group": "public",
+     "tags": {
+      "data": [
+       "anatomical segmentation technique",
+       "brain activity",
+       "drug-resistant epilepsy"
+      ],
+      "total": 26,
+      "size": 15,
+      "from": 0
+     }
+    },
+    {
+     "badges": [
+      "isTrending",
+      "hasInDepthMetaData",
+      "Dataset;#71555A"
+     ],
+     "highlightColor": null,
+     "id": "f1fe19e8-99bd-44bc-9616-a52850680777",
+     "type": "Dataset version",
+     "category": "Dataset",
+     "title": "Julich-Brain Atlas, cytoarchitectonic maps (v3.1)",
+     "fields": {
+      "releasedAt": {
+       "value": "2024-06-22"
+      },
+      "accessibility": {
+       "value": "free access"
+      },
+      "custodians": [
+       {
+        "reference": "01784c79-9a7b-4b47-83b6-0f50c075af81",
+        "value": "Amunts, K."
+       }
+      ],
+      "description": {
+       "value": "The Julich-Brain Atlas (RRID:SCR_023277) presents in this dataset cytoarchitectonic maps in several coordinate spaces, such as MNI Colin 27, MNI ICBM 152, and Free Surfer FsAverage-7. These maps originate from peer-reviewed probability maps (PMs) that define both cortical and subcortical brain regions. Notably, these probability maps account for the brain's inter-individual variability by analyzing data from ten post-mortem samples. For a whole-brain parcellation, the available probability maps are combined into a maximum probability map (MPM) by considering for each voxel the probability of all cytoarchitectonic brain regions, and determining the most probable assignment. The atlas was used as a reference atlas for the Human Brain Project and is deeply embedded within the European research infrastructure platform, EBRAINS. Furthermore, the atlas is continuously evolving and regularly updated with new areas. The [siibra toolsuite](https://siibra-python.readthedocs.io) provides an automated access to the Atlas, to speed up your work."
+      }
+     },
+     "previewImage": "https://data-proxy.ebrains.eu/api/v1/public/buckets/d-f1fe19e8-99bd-44bc-9616-a52850680777/preview_a52850680777.png",
+     "group": "public",
+     "tags": {
+      "data": [
+       "anatomical parcellation technique",
+       "brain",
+       "brain mapping"
+      ],
+      "total": 7,
+      "size": 7,
+      "from": 0
+     }
+    }
+   ],
+   "total": 1210,
+   "types": {
+    "": {
+     "count": 5292
+    },
+    "Others": {
+     "count": 310
+    },
+    "Project": {
+     "count": 141
+    },
+    "(Meta)Data Model": {
+     "count": 4
+    },
+    "Dataset": {
+     "count": 1210
+    },
+    "Web service": {
+     "count": 38
+    },
+    "Model": {
+     "count": 352
+    },
+    "Contributor": {
+     "count": 2866
+    },
+    "Service": {
+     "count": 38
+    },
+    "Software": {
+     "count": 333
+    }
+   },
+   "suggestions": {},
+   "aggregations": {
+    "types": {
+     "keywords": [],
+     "others": 0,
+     "count": 0
+    },
+    "keywords": {
+     "keywords": [
+      {
+       "count": 641,
+       "value": "brain mapping"
+      },
+      {
+       "count": 158,
+       "value": "cytoarchitecture"
+      },
+      {
+       "count": 106,
+       "value": "receptor architecture"
+      }
+     ],
+     "others": 1588,
+     "count": 957
+    },
+    "accessibility": {
+     "keywords": [
+      {
+       "count": 1079,
+       "value": "free access"
+      },
+      {
+       "count": 68,
+       "value": "under embargo"
+      },
+      {
+       "count": 45,
+       "value": "controlled access"
+      }
+     ],
+     "others": 0,
+     "count": 4
+    },
+    "species": {
+     "keywords": [
+      {
+       "count": 659,
+       "value": "Homo sapiens"
+      },
+      {
+       "count": 253,
+       "value": "Mus musculus"
+      },
+      {
+       "count": 137,
+       "value": "Macaca fascicularis"
+      }
+     ],
+     "others": 8,
+     "count": 16
+    },
+    "techniques": {
+     "keywords": [
+      {
+       "count": 504,
+       "value": "cytoarchitectonic mapping"
+      },
+      {
+       "count": 419,
+       "value": "magnetic resonance imaging"
+      },
+      {
+       "count": 411,
+       "value": "silver staining"
+      }
+     ],
+     "others": 2637,
+     "count": 282
+    },
+    "experimentalApproach": {
+     "keywords": [
+      {
+       "count": 726,
+       "value": "anatomy"
+      },
+      {
+       "count": 604,
+       "value": "microscopy"
+      },
+      {
+       "count": 587,
+       "value": "histology"
+      }
+     ],
+     "others": 348,
+     "count": 34
+    },
+    "services": {
+     "keywords": [
+      {
+       "count": 247,
+       "value": "siibra-explorer"
+      },
+      {
+       "count": 69,
+       "value": "LocaliZoom"
+      },
+      {
+       "count": 9,
+       "value": "MeshView"
+      }
+     ],
+     "others": 0,
+     "count": 6
+    },
+    "contentTypes": {
+     "keywords": [
+      {
+       "count": 587,
+       "value": "application/pdf"
+      },
+      {
+       "count": 417,
+       "value": "application/vnd.nifti.1"
+      },
+      {
+       "count": 211,
+       "value": "text/tab-separated-values"
+      }
+     ],
+     "others": 422,
+     "count": 84
+    },
+    "studiedBrainRegion": {
+     "keywords": [
+      {
+       "count": 56,
+       "value": "brain"
+      },
+      {
+       "count": 49,
+       "value": "basic cell groups and regions (Allen Mouse Brain Atlas)"
+      },
+      {
+       "count": 22,
+       "value": "brain (Waxholm Space Rat Brain Atlas)"
+      }
+     ],
+     "others": 1516,
+     "count": 776
+    }
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 1210,
+  "first": {
+   "provider": "ebrains",
+   "id": "67eea200-0033-4bae-8dde-9d9f2ed463af",
+   "title": "MOBILE: Multimodal Whole Brain Imaging in Epilepsy (v1.1)",
+   "url": "https://search.kg.ebrains.eu/instances/67eea200-0033-4bae-8dde-9d9f2ed463af",
+   "text": "Multimodal Whole Brain Imaging in Epilepsy (MOBILE) is a multimodal dataset from 30 drug-resistant focal epilepsy (DRFE) patients and 32 age-matched healthy controls, probing brain structure and function at multiple scales using invasive and non-invasive electrophysiology and imaging measures. In patients it assembles raw and processed data from: fluorodeoxyglucose positron emission tomography (18F-FDG-PET), simultaneous electroencephalography-magnetoencephalography (EEG-MEG), stereotactic-electroencephalography (SEEG) recordings of seizures, interictal awake resting state and sleep alongside post-implantation computed tomography (CT) scan with SEEG electrodes, high-resolution proton magnetic resonance imaging (MRI) at 3T and 7T, magnetic resonance spectroscopy imaging (MRSI) at 3T, and sodium MRI at 7T. Patients who had surgery also underwent a post-surgical 3T MRI. In control participants it assembles raw and processed data from: simultaneous EEG-MEG, high-resolution proton MRI at 3T and 7T, sodium MRI at 7T, phosphorous MRI at 7T, and simultaneous EEG and functional MRI acquisition (EEG-fMRI) at 7T. Data across these various modalities were acquired for each control participant whenever feasible. The 7T proton MRI protocol across the patients and controls includes anatomical T1 weighted (T1w) and T2 weighted (T2w), diffusion (dMRI), and resting state functional (rsfMRI) data. The 3T MRI proton protocol includes anatomical T1w, dMRI, and either MRSI for the patients or rsfMRI acquisitions for controls. The 3T post-surgical MRI proton protocol includes an anatomical T1w acquisition. The control cohort underwent additional 7T phosphorous imaging and simultaneous 7T EEG-fMRI. The 7T MOBILE database thus includes 3D quantitative information probing: 1. Ion homeostasis assessed by sodium concentrations (7T sodium MRI) 2. Metabolism assessed by glucose metabolic rate (18F-FDG-PET), N acetyl-aspartate (NAA), total creatine, myo-Inositol, and choline compounds concentrations (3T MRSI), ATP concentration (7T phosphorous MRSI) 3. Neuronal activity assessed by local field potentials (LFPs) and magnetic field recordings (SEEG, EEG-MEG) 4. Hemodynamic activity assessed by blood oxygen level dependent (BOLD) signal recording (3T and 7T rsfMRI), and simultaneous hemodynamic BOLD and neuronal activity (7T EEG-fMRI) 5. Structural integrity and organization assessed by structural imaging and tractography (T1w, T2w, and dMRI at 3T and 7T). 18F-Fluorodeoxyglucose brain function brain structure",
+   "kind": "dataset",
+   "extra": {
+    "released": "2026-07-10",
+    "access": "controlled access",
+    "custodians": [
+     "Guye, M."
+    ]
+   }
+  }
+ }
+}

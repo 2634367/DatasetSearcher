@@ -1,0 +1,67 @@
+name: inner_speech
+description: Inner-speech and covert-speech datasets.
+kind: datasets
+deep: false
+find:
+- [inner, covert, silent, imagined, internal, subvocal, mental, unspoken, implicit,
+   'in {their,your,the,his,her} {head,mind}', 'without {speaking,vocalizing,saying,moving {their,the} lips}']
+- [speech, speaking, 'say*', articulation, phonation, pronunciation, voice, monologue, dialogue,
+   narration, verbalization, rehearsal, talking, 'tell*', naming, reading, counting, recitation,
+   repetition, answering, fluency, '{word,verb,sentence} generation', 'generat*', word association]
+within: 4
+not: [silent reading]
+also:
+- '{private,subvocalized,intrapersonal,introspective} speech'
+- subvocalization
+- self-talk
+- '{suppressed,latent} articulation'
+- '{imagined,subvocalized} phonemes'
+- '{intended phoneme production,imagined phoneme articulation}'
+- '{inner,internal,imagined} hearing'
+- '{silent,imagined} story'
+- '{talking,voice} in {your,the,one''s} head'
+- mind voice
+- silent communication
+- secret word
+- '{articulatory,phonological,speech,auditory verbal,auditory linguistic} imagery'
+- '{speech,articulatory} motor imagery'
+- articulatory {rehearsal,loop activity}
+- phonological {rehearsal,loop rehearsal}
+- speech BCI
+- motor {simulation of speech,speech simulation}
+- speech planning without execution
+- inhibited speech execution
+- internal {phonological encoding,motor speech command,auditory representation,commentary,yes/no task}
+- efference copy speech
+- forward model speech prediction
+- '{prearticulatory,premotor speech} activation'
+- simulated hearing of speech
+- self-generated {auditory percept,voice}
+- internally generated speech percept
+- '{verbal,endogenous} auditory experience'
+- verbal working memory rehearsal
+- active phonological maintenance
+- '{non-acoustic speech,internal verbal command,neural verbal intent,pre-speech neural} decoding'
+- subvocal EMG speech
+- verbal {mentation,thinking,thought,cognition,ideation,awareness,self awareness,stream of consciousness}
+- verbal conscious {content,experience}
+- '{linguistic,phonological,lexical,auditory,discursive} thought'
+- '{thought,thinking} in {words,language}'
+- thoughts in the form of words
+- voice of thought
+- narrated {thought,cognition}
+- thought {speech,verbalization,probe}
+- linguistic {consciousness,phenomenology}
+- running commentary voice
+- verbal phenomenal content
+- propositional inner awareness
+- conscious verbal tokening
+- '{verb,word,sentence,category,internal response} generation'
+- '{verbal,letter,phonemic,semantic,category} fluency'
+- covert language production
+- '{silently tell,think silently}'
+- '{mental,imagined} verbal response'
+- non-vocalized response
+- mental response selection
+
+keep: all

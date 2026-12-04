@@ -1,0 +1,125 @@
+{
+ "provider": "semanticscholar",
+ "query": "\"inner speech\" + fMRI",
+ "responses": [
+  {
+   "total": 75,
+   "token": null,
+   "data": [
+    {
+     "paperId": "0096bab897a8ccaf558baee9970ba79d0cea0c53",
+     "externalIds": {
+      "MAG": "2579954842",
+      "DOI": "10.11621/PIR.2016.0401",
+      "CorpusId": 151950061
+     },
+     "url": "https://www.semanticscholar.org/paper/0096bab897a8ccaf558baee9970ba79d0cea0c53",
+     "title": "L.S. Vygotsky in the 21st century",
+     "year": 2016,
+     "isOpenAccess": true,
+     "openAccessPdf": {
+      "url": "https://psychologyinrussia.com/volumes/pdf/2016_4/psychology_2016_4_1.pdf",
+      "status": "GOLD",
+      "license": "CCBYNC",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.11621/PIR.2016.0401?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.11621/PIR.2016.0401, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+     },
+     "authors": [
+      {
+       "authorId": "152610279",
+       "name": "A. Ardila"
+      }
+     ],
+     "abstract": "Although Lev Vygotsky\u2019s interpretation of human cognition was proposed almost one century ago, new scientific and technological advances have significantly supported many of his ideas and hypotheses. His cultural-historical theory of psychological processes, and his contributions to educational psychology, have continued growing without interruption. In this paper, three of Vygotsky\u2019s hypotheses are examined in light of 21st century scientific developments: 1) The influence of cultural factors on human cognition. A diversity of research studies in different countries has corroborated the crucial impact of culture on cognitive test performance; 2) The role of language in higher psychological processes. According to Vygotsky\u2019s cultural-historical approach, cognitive processes (\u201ccomplex psychological processes\u201d) are social in origin, but complex and hierarchical in their structure. Intrinsic to the systemic organization of higher cognitive processes is the engagement of external artifacts (objects, symbols, signs), which have an independent history of development within a culture; and 3) The hypothesis that thought and general complex cognition is associated with certain \u201cinner speech.\u201d Some contemporary neuroimaging studies (particularly PET and fMRI) analyzing \u201cinner speech\u201d have been carried out. These studies have attempted to find the areas of the brain involved in \u201cinner speech.\u201d These scientific advances significantly support Vygotsky\u2019s interpretation of human cognition. It has been found that inner speech depends on activity in Broca\u2019s area and related brain network activity in the left hemisphere. Hence, inner speech is closely related to grammar, language production, and executive functions. Vygotsky\u2019s important contribution to the understanding of psychological processes has stimulated, and continues to stimulate, a substantial amount of research in this area."
+    },
+    {
+     "paperId": "0547ddc22b0fd06e8a42d12a7c63b666f35f6217",
+     "externalIds": {
+      "DBLP": "journals/corr/abs-2306-10854",
+      "ArXiv": "2306.10854",
+      "DOI": "10.48550/arXiv.2306.10854",
+      "CorpusId": 259203298
+     },
+     "url": "https://www.semanticscholar.org/paper/0547ddc22b0fd06e8a42d12a7c63b666f35f6217",
+     "title": "Performance of data-driven inner speech decoding with same-task EEG-fMRI data fusion and bimodal models",
+     "year": 2023,
+     "isOpenAccess": true,
+     "openAccessPdf": {
+      "url": "http://arxiv.org/pdf/2306.10854",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.10854, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+     },
+     "authors": [
+      {
+       "authorId": "2166685020",
+       "name": "Holly Wilson"
+      },
+      {
+       "authorId": "2067204556",
+       "name": "Scott Wellington"
+      },
+      {
+       "authorId": "80342407",
+       "name": "F. Liwicki"
+      }
+     ],
+     "abstract": "Decoding inner speech from the brain signal via hybridisation of fMRI and EEG data is explored to investigate the performance benefits over unimodal models. Two different bimodal fusion approaches are examined: concatenation of probability vectors output from unimodal fMRI and EEG machine learning models, and data fusion with feature engineering. Same task inner speech data are recorded from four participants, and different processing strategies are compared and contrasted to previously-employed hybridisation methods. Data across participants are discovered to encode different underlying structures, which results in varying decoding performances between subject-dependent fusion models. Decoding performance is demonstrated as improved when pursuing bimodal fMRI-EEG fusion strategies, if the data show underlying structure."
+    },
+    {
+     "paperId": "0c85a25cce4ea4f01284ad6d76f6c06d979f8bcb",
+     "externalIds": {
+      "MAG": "2001515494",
+      "DOI": "10.15369/SUJMS.25.283",
+      "CorpusId": 143789048
+     },
+     "url": "https://www.semanticscholar.org/paper/0c85a25cce4ea4f01284ad6d76f6c06d979f8bcb",
+     "title": "An fMRI Study of an Abnormal Neurovascular Response in the Right Premotor Cortex during Inner Speech and the Relationship to Auditory Hallucinations in Patients with Schizophrenia",
+     "year": 2013,
+     "isOpenAccess": true,
+     "openAccessPdf": {
+      "url": "https://www.jstage.jst.go.jp/article/sujms/25/4/25_283/_pdf",
+      "status": "GOLD",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.15369/SUJMS.25.283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.15369/SUJMS.25.283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+     },
+     "authors": [
+      {
+       "authorId": "29860536",
+       "name": "Sayaka Hasegawa"
+      },
+      {
+       "authorId": "2455513",
+       "name": "Masayuki Tani"
+      },
+      {
+       "authorId": "2521069",
+       "name": "M. Mimura"
+      }
+     ],
+     "abstract": "There is evidence for sensory and cognitive impairments at multiple levels in schizophrenia, which may be related to the clinical symptoms of the condition. Inner speech involves both auditory and language systems and dysfunction of inner speech and may be associated with auditory hallucinations in schizophrenia. We used functional magnetic resonance imaging to examine this association by measuring brain activation in 23 patients with schizophrenia and 23 healthy control individuals. The participants performed an auditory verbal working memory task that required inner speech in the form of subvocal rehearsal. The control participants showed prominent activation in the inferior frontal cortex (IFC), premotor cortex (PMC), superior temporal cortex (STC), and lateral parietal cortex (LPC) bilaterally, throughout the task. In contrast, patients with schizophrenia showed signi cant activation in STC bilaterally during encoding phase and in the IFC, PMC, STC, and LPC bilaterally during the recognition phase. A comparison between groups showed that controls had greater activation during rehearsal in the IFC, LPC, and PMC bilaterally than patients with schizophrenia. In the region-of-interest analysis, we observed a significant negative correlation between right PMC activation and Auditory Hallucination Rating Scale scores as well as the hallucination item in the Positive and Negative Syndrome Scale. These observations indicate that inner speech is impaired in schizophrenia and that the severity of auditory hallucinations is associated with abnormal activation in the right PMC during inner speech."
+    }
+   ]
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 75,
+  "first": {
+   "provider": "semanticscholar",
+   "id": "0096bab897a8ccaf558baee9970ba79d0cea0c53",
+   "title": "L.S. Vygotsky in the 21st century",
+   "url": "https://www.semanticscholar.org/paper/0096bab897a8ccaf558baee9970ba79d0cea0c53",
+   "text": "Although Lev Vygotsky\u2019s interpretation of human cognition was proposed almost one century ago, new scientific and technological advances have significantly supported many of his ideas and hypotheses. His cultural-historical theory of psychological processes, and his contributions to educational psychology, have continued growing without interruption. In this paper, three of Vygotsky\u2019s hypotheses are examined in light of 21st century scientific developments: 1) The influence of cultural factors on human cognition. A diversity of research studies in different countries has corroborated the crucial impact of culture on cognitive test performance; 2) The role of language in higher psychological processes. According to Vygotsky\u2019s cultural-historical approach, cognitive processes (\u201ccomplex psychological processes\u201d) are social in origin, but complex and hierarchical in their structure. Intrinsic to the systemic organization of higher cognitive processes is the engagement of external artifacts (objects, symbols, signs), which have an independent history of development within a culture; and 3) The hypothesis that thought and general complex cognition is associated with certain \u201cinner speech.\u201d Some contemporary neuroimaging studies (particularly PET and fMRI) analyzing \u201cinner speech\u201d have been carried out. These studies have attempted to find the areas of the brain involved in \u201cinner speech.\u201d These scientific advances significantly support Vygotsky\u2019s interpretation of human cognition. It has been found that inner speech depends on activity in Broca\u2019s area and related brain network activity in the left hemisphere. Hence, inner speech is closely related to grammar, language production, and executive functions. Vygotsky\u2019s important contribution to the understanding of psychological processes has stimulated, and continues to stimulate, a substantial amount of research in this area.",
+   "kind": "paper",
+   "extra": {
+    "doi": "10.11621/PIR.2016.0401",
+    "pmid": "",
+    "pmcid": "",
+    "arxiv": "",
+    "year": 2016,
+    "open_access": true
+   }
+  }
+ }
+}

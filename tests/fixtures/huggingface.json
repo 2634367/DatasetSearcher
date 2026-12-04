@@ -1,0 +1,111 @@
+{
+ "provider": "huggingface",
+ "query": "inner speech",
+ "responses": [
+  [
+   {
+    "_id": "6a9858c2329ca22de647b29a",
+    "id": "raei/Kunz-2025-InnerSpeechMotorCortexImplicationsSpeechNeuroprostheses",
+    "author": "raei",
+    "cardData": {
+     "license": "cc0-1.0",
+     "pretty_name": "Kunz et al. (2025) Inner Speech in Motor Cortex",
+     "size_categories": [
+      "10GB<n<100GB"
+     ],
+     "tags": [
+      "neuroscience",
+      "brain-computer-interface",
+      "intracortical-recordings"
+     ]
+    },
+    "disabled": false,
+    "gated": false,
+    "lastModified": "2026-09-02T17:14:24.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3f4006d62f8781c59c50b9cda0d6474ec39161e1",
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tInner speech in motor cortex and implications for speech neuroprostheses\n\t\n\nThis is an unofficial mirror of the public dataset accompanying Kunz et al.\n(2025). It is not affiliated with or endorsed by the dataset authors, their\ninstitutions, or Dryad.\n\n\t\n\t\t\n\t\n\t\n\t\tSource and documentation\n\t\n\n\nOriginal dataset: Dryad DOI 10.5061/dryad.gf1vhhn1j\nSource version: 2, published July 30, 2025\nArticle: Kunz et al., Cell (2025)\nOriginal dataset documentation: DRYAD_README.md\nOfficial\u2026 See the full description on the dataset page: https://huggingface.co/datasets/raei/Kunz-2025-InnerSpeechMotorCortexImplicationsSpeechNeuroprostheses.",
+    "downloads": 834,
+    "tags": [
+     "license:cc0-1.0",
+     "region:us",
+     "neuroscience"
+    ],
+    "createdAt": "2026-09-02T17:11:30.000Z",
+    "key": ""
+   },
+   {
+    "_id": "6aee2e0d9cd91f015e37c1fc",
+    "id": "SultanAlshehhi/eeg-speech-synthesis-inner-speech",
+    "author": "SultanAlshehhi",
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "license": "cc-by-4.0",
+     "task_categories": [
+      "time-series-forecasting",
+      "text-classification",
+      "feature-extraction"
+     ],
+     "tags": [
+      "eeg",
+      "brain-computer-interface",
+      "bci"
+     ],
+     "size_categories": [
+      "1K<n<10K"
+     ],
+     "configs": [
+      {
+       "config_name": "default",
+       "data_files": [
+        {
+         "split": "train",
+         "path": "features/final_combined_raw.csv"
+        }
+       ]
+      }
+     ]
+    },
+    "disabled": false,
+    "gated": "manual",
+    "lastModified": "2026-11-06T19:49:40.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "554be74c7712f83dcac88d4aef4a8c5cf7d1ea30",
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tSpeech Synthesis from EEG Signals: Cueless Inner Speech Dataset\n\t\n\n\n\n\nOfficial repository and dataset for the paper:\"Speech Synthesis from EEG Signals Using Machine Learning Techniques\"Published in the 2025 3rd International Conference on Cyber Resilience (ICCR), IEEE.\n\n\n\t\n\t\t\n\t\n\t\n\t\t\ud83d\udcd6 Overview\n\t\n\nLocked-in syndrome (LIS) presents a severe communication barrier for individuals who retain cognitive awareness but lose all motor pathways for speech and movement. This dataset provides\u2026 See the full description on the dataset page: https://huggingface.co/datasets/SultanAlshehhi/eeg-speech-synthesis-inner-speech.",
+    "downloads": 50,
+    "tags": [
+     "task_categories:time-series-forecasting",
+     "task_categories:text-classification",
+     "task_categories:feature-extraction"
+    ],
+    "createdAt": "2026-11-06T19:44:13.000Z",
+    "key": ""
+   }
+  ]
+ ],
+ "expect": {
+  "n": 2,
+  "next_is_none": true,
+  "total": null,
+  "first": {
+   "provider": "huggingface",
+   "id": "raei/Kunz-2025-InnerSpeechMotorCortexImplicationsSpeechNeuroprostheses",
+   "title": "Kunz et al. (2025) Inner Speech in Motor Cortex",
+   "url": "https://huggingface.co/datasets/raei/Kunz-2025-InnerSpeechMotorCortexImplicationsSpeechNeuroprostheses",
+   "text": "Kunz et al. (2025) Inner Speech in Motor Cortex \n\t\n\t\t\n\t\n\t\n\t\tInner speech in motor cortex and implications for speech neuroprostheses\n\t\n\nThis is an unofficial mirror of the public dataset accompanying Kunz et al.\n(2025). It is not affiliated with or endorsed by the dataset authors, their\ninstitutions, or Dryad.\n\n\t\n\t\t\n\t\n\t\n\t\tSource and documentation\n\t\n\n\nOriginal dataset: Dryad DOI 10.5061/dryad.gf1vhhn1j\nSource version: 2, published July 30, 2025\nArticle: Kunz et al., Cell (2025)\nOriginal dataset documentation: DRYAD_README.md\nOfficial\u2026 See the full description on the dataset page: https://huggingface.co/datasets/raei/Kunz-2025-InnerSpeechMotorCortexImplicationsSpeechNeuroprostheses. license:cc0-1.0 region:us neuroscience",
+   "kind": "dataset",
+   "extra": {
+    "downloads": 834,
+    "likes": 0,
+    "updated": "2026-09-02T17:14:24.000Z",
+    "gated": false
+   }
+  }
+ }
+}

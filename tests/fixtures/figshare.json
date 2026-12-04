@@ -1,0 +1,98 @@
+{
+ "provider": "figshare",
+ "query": "\"inner speech\"",
+ "responses": [
+  [
+   {
+    "project_id": null,
+    "id": 33473329,
+    "title": "Supplementary file 1_Inner speech-related brain areas mapped using a novel rhyming task.pdf",
+    "doi": "10.3389/fpsyg.2026.1856832.s001",
+    "handle": "",
+    "url": "https://api.figshare.com/v2/articles/33473329",
+    "published_date": "2026-09-09T04:42:22Z",
+    "thumb": "https://s3-eu-west-1.amazonaws.com/ppreviews-frontiersin-8483929402184328/68332174/thumb.png",
+    "defined_type": 3,
+    "defined_type_name": "dataset",
+    "group_id": 11860,
+    "url_private_api": "https://api.figshare.com/v2/account/articles/33473329",
+    "url_public_api": "https://api.figshare.com/v2/articles/33473329",
+    "url_private_html": "https://figshare.com/account/articles/33473329",
+    "url_public_html": "https://frontiersin.figshare.com/articles/dataset/Supplementary_file_1_Inner_speech-related_brain_areas_mapped_using_a_novel_rhyming_task_pdf/33473329",
+    "timeline": {
+     "posted": "2026-09-09T04:42:22"
+    },
+    "resource_title": "Inner speech-related brain areas mapped using a novel rhyming task",
+    "resource_doi": "10.3389/fpsyg.2026.1856832",
+    "created_date": "2026-09-09T04:42:22Z",
+    "modified_date": "2026-09-09T04:42:22Z"
+   },
+   {
+    "project_id": null,
+    "id": 32446191,
+    "title": "Data Sheet 1_The current status of foundation models in decoding inner speech from non-invasive brain signals: a mini review.pdf",
+    "doi": "10.3389/fnhum.2026.1838064.s001",
+    "handle": "",
+    "url": "https://api.figshare.com/v2/articles/32446191",
+    "published_date": "2026-05-28T06:18:33Z",
+    "thumb": "https://s3-eu-west-1.amazonaws.com/ppreviews-frontiersin-8483929402184328/65008797/thumb.png",
+    "defined_type": 3,
+    "defined_type_name": "dataset",
+    "group_id": 11809,
+    "url_private_api": "https://api.figshare.com/v2/account/articles/32446191",
+    "url_public_api": "https://api.figshare.com/v2/articles/32446191",
+    "url_private_html": "https://figshare.com/account/articles/32446191",
+    "url_public_html": "https://frontiersin.figshare.com/articles/dataset/Data_Sheet_1_The_current_status_of_foundation_models_in_decoding_inner_speech_from_non-invasive_brain_signals_a_mini_review_pdf/32446191",
+    "timeline": {
+     "posted": "2026-05-28T06:18:33"
+    },
+    "resource_title": "The current status of foundation models in decoding inner speech from non-invasive brain signals: a mini review",
+    "resource_doi": "10.3389/fnhum.2026.1838064",
+    "created_date": "2026-05-28T06:18:33Z",
+    "modified_date": "2026-05-28T06:18:33Z"
+   },
+   {
+    "project_id": null,
+    "id": 32322756,
+    "title": "Data Sheet 1_\u201cA thought I can talk to\u201d: dialogical self-regulation through spontaneous inner voice personification in a gifted adolescent.pdf",
+    "doi": "10.3389/fpsyg.2026.1815412.s001",
+    "handle": "",
+    "url": "https://api.figshare.com/v2/articles/32322756",
+    "published_date": "2026-05-19T05:38:43Z",
+    "thumb": "https://s3-eu-west-1.amazonaws.com/ppreviews-frontiersin-8483929402184328/64694478/thumb.png",
+    "defined_type": 3,
+    "defined_type_name": "dataset",
+    "group_id": 11860,
+    "url_private_api": "https://api.figshare.com/v2/account/articles/32322756",
+    "url_public_api": "https://api.figshare.com/v2/articles/32322756",
+    "url_private_html": "https://figshare.com/account/articles/32322756",
+    "url_public_html": "https://frontiersin.figshare.com/articles/dataset/Data_Sheet_1_A_thought_I_can_talk_to_dialogical_self-regulation_through_spontaneous_inner_voice_personification_in_a_gifted_adolescent_pdf/32322756",
+    "timeline": {
+     "posted": "2026-05-19T05:38:43"
+    },
+    "resource_title": "\u201cA thought I can talk to\u201d: dialogical self-regulation through spontaneous inner voice personification in a gifted adolescent",
+    "resource_doi": "10.3389/fpsyg.2026.1815412",
+    "created_date": "2026-05-19T05:38:44Z",
+    "modified_date": "2026-05-19T05:38:44Z"
+   }
+  ]
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": null,
+  "first": {
+   "provider": "figshare",
+   "id": "10.3389/fpsyg.2026.1856832.s001",
+   "title": "Supplementary file 1_Inner speech-related brain areas mapped using a novel rhyming task.pdf",
+   "url": "https://frontiersin.figshare.com/articles/dataset/Supplementary_file_1_Inner_speech-related_brain_areas_mapped_using_a_novel_rhyming_task_pdf/33473329",
+   "text": "",
+   "kind": "dataset",
+   "extra": {
+    "published": "2026-09-09T04:42:22Z",
+    "id": 33473329,
+    "doi": "10.3389/fpsyg.2026.1856832.s001"
+   }
+  }
+ }
+}

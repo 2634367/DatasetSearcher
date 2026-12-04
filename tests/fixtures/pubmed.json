@@ -1,0 +1,48 @@
+{
+ "provider": "pubmed",
+ "query": "\"inner speech\" AND fMRI",
+ "responses": [
+  {
+   "header": {
+    "type": "esearch",
+    "version": "0.3"
+   },
+   "esearchresult": {
+    "count": "97",
+    "retmax": "25",
+    "retstart": "0",
+    "idlist": [
+     "42294101"
+    ],
+    "translationset": [
+     {
+      "from": "fMRI",
+      "to": "\"magnetic resonance imaging\"[MeSH Terms] OR (\"magnetic\"[All Fields] AND \"resonance\"[All Fields] AND \"imaging\"[All Fields]) OR \"magnetic resonance imaging\"[All Fields] OR \"fmri\"[All Fields]"
+     }
+    ],
+    "querytranslation": "\"inner speech\"[All Fields] AND (\"magnetic resonance imaging\"[MeSH Terms] OR (\"magnetic\"[All Fields] AND \"resonance\"[All Fields] AND \"imaging\"[All Fields]) OR \"magnetic resonance imaging\"[All Fields] OR \"fmri\"[All Fields])"
+   }
+  },
+  "<PubmedArticleSet><PubmedArticle><MedlineCitation Status=\"PubMed-not-MEDLINE\" Owner=\"NLM\"><PMID Version=\"1\">42294101</PMID><DateCompleted><Year>2026</Year><Month>06</Month><Day>15</Day></DateCompleted><DateRevised><Year>2026</Year><Month>08</Month><Day>13</Day></DateRevised><Article PubModel=\"Electronic-eCollection\"><Journal><ISSN IssnType=\"Print\">1662-5161</ISSN><JournalIssue CitedMedium=\"Print\"><Volume>20</Volume><PubDate><Year>2026</Year></PubDate></JournalIssue><Title>Frontiers in human neuroscience</Title><ISOAbbreviation>Front Hum Neurosci</ISOAbbreviation></Journal><ArticleTitle>The current status of foundation models in decoding inner speech from non-invasive brain signals: a mini review.</ArticleTitle><Pagination><StartPage>1838064</StartPage><MedlinePgn>1838064</MedlinePgn></Pagination><ELocationID EIdType=\"pii\" ValidYN=\"Y\">1838064</ELocationID><ELocationID EIdType=\"doi\" ValidYN=\"Y\">10.3389/fnhum.2026.1838064</ELocationID><Abstract><AbstractText>Inner speech (IS), or imagined speech without overt articulation, is a promising target for brain-computer interfaces (BCIs) aimed at restoring communication in individuals with severe speech impairments, such as locked-in syndrome. Foundation models (FMs), typically trained using self-supervised learning (SSL) on large-scale datasets, offer new opportunities for learning transferable and robust representations from neural signals. This mini review provides an overview of FM-based approaches for IS decoding using non-invasive neuroimaging modalities, including functional magnetic resonance imaging, electroencephalography, magnetoencephalography, and functional near-infrared spectroscopy, highlighting architectural trends, pretraining strategies, and model adaptation techniques. We discuss how recent models move beyond task-specific classification toward scalable representation learning and semantic-level decoding. Despite these advances, several challenges remain, including the weak, noisy, and non-stationary nature of neural signals, variability in data acquisition, and limitations in dataset scale, standardization, computational resources, interpretability, and evaluation metrics. Ethical and privacy considerations are also critical. Overall, FMs provide a promising paradigm for non-invasive IS decoding, addressing neurophysiological, methodological, and ethical challenges is essential for developing scalable and reliable BCI systems.</AbstractText><CopyrightInformation>Copyright &#xa9; 2026 S&#xfc;mer-Arpak, Saini, Chakladar, Varun and Simistira Liwicki.</CopyrightInformation></Abstract><Language>eng</Language><PublicationTypeList><PublicationType UI=\"D016428\">Journal Article</PublicationType><PublicationType UI=\"D016454\">Review</PublicationType></PublicationTypeList><ArticleDate DateType=\"Electronic\"><Year>2026</Year><Month>05</Month><Day>28</Day></ArticleDate></Article><MedlineJournalInfo><Country>Switzerland</Country><MedlineTA>Front Hum Neurosci</MedlineTA><NlmUniqueID>101477954</NlmUniqueID><ISSNLinking>1662-5161</ISSNLinking></MedlineJournalInfo><KeywordList Owner=\"NOTNLM\"><Keyword MajorTopicYN=\"N\">deep learning</Keyword><Keyword MajorTopicYN=\"N\">foundation models</Keyword><Keyword MajorTopicYN=\"N\">inner speech decoding</Keyword><Keyword MajorTopicYN=\"N\">neural signals</Keyword><Keyword MajorTopicYN=\"N\">non-invasive neuro imaging</Keyword></KeywordList><CoiStatement>The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</CoiStatement></MedlineCitation><PubmedData><History><PubMedPubDate PubStatus=\"received\"><Year>2026</Year><Month>3</Month><Day>24</Day></PubMedPubDate><PubMedPubDate PubStatus=\"revised\"><Year>2026</Year><Month>5</Month><Day>1</Day></PubMedPubDate><PubMedPubDate PubStatus=\"accepted\"><Year>2026</Year><Month>5</Month><Day>5</Day></PubMedPubDate><PubMedPubDate PubStatus=\"medline\"><Year>2026</Year><Month>6</Month><Day>15</Day><Hour>12</Hour><Minute>53</Minute></PubMedPubDate><PubMedPubDate PubStatus=\"pubmed\"><Year>2026</Year><Month>6</Month><Day>15</Day><Hour>12</Hour><Minute>52</Minute></PubMedPubDate><PubMedPubDate PubStatus=\"entrez\"><Year>2026</Year><Month>6</Month><Day>15</Day><Hour>7</Hour><Minute>43</Minute></PubMedPubDate><PubMedPubDate PubStatus=\"pmc-release\"><Year>2026</Year><Month>5</Month><Day>28</Day></PubMedPubDate></History><PublicationStatus>epublish</PublicationStatus><ArticleIdList><ArticleId IdType=\"pubmed\">42294101</ArticleId><ArticleId IdType=\"pmc\">PMC13254259</ArticleId><ArticleId IdType=\"doi\">10.3389/fnhum.2026.1838064</ArticleId></ArticleIdList></PubmedData></PubmedArticle></PubmedArticleSet>"
+ ],
+ "expect": {
+  "n": 1,
+  "next_is_none": true,
+  "total": 97,
+  "first": {
+   "provider": "pubmed",
+   "id": "42294101",
+   "title": "The current status of foundation models in decoding inner speech from non-invasive brain signals: a mini review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42294101/",
+   "text": "Inner speech (IS), or imagined speech without overt articulation, is a promising target for brain-computer interfaces (BCIs) aimed at restoring communication in individuals with severe speech impairments, such as locked-in syndrome. Foundation models (FMs), typically trained using self-supervised learning (SSL) on large-scale datasets, offer new opportunities for learning transferable and robust representations from neural signals. This mini review provides an overview of FM-based approaches for IS decoding using non-invasive neuroimaging modalities, including functional magnetic resonance imaging, electroencephalography, magnetoencephalography, and functional near-infrared spectroscopy, highlighting architectural trends, pretraining strategies, and model adaptation techniques. We discuss how recent models move beyond task-specific classification toward scalable representation learning and semantic-level decoding. Despite these advances, several challenges remain, including the weak, noisy, and non-stationary nature of neural signals, variability in data acquisition, and limitations in dataset scale, standardization, computational resources, interpretability, and evaluation metrics. Ethical and privacy considerations are also critical. Overall, FMs provide a promising paradigm for non-invasive IS decoding, addressing neurophysiological, methodological, and ethical challenges is essential for developing scalable and reliable BCI systems. deep learning foundation models inner speech decoding neural signals non-invasive neuro imaging",
+   "kind": "paper",
+   "extra": {
+    "pmid": "42294101",
+    "pmcid": "PMC13254259",
+    "doi": "10.3389/fnhum.2026.1838064",
+    "year": "2026",
+    "open_access": true
+   }
+  }
+ }
+}

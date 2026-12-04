@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datasetsearcher"
+version = "0.1.0"
+description = "Search dataset repositories, paper indexes and code hubs from YAML search files"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "PyYAML>=6.0",
+    "click>=8.1",
+    "tqdm>=4.66",
+    "wordfreq>=3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+dsearch = "datasetsearcher.cli:main"
+
+[project.entry-points."datasetsearcher.providers"]
+# External packages can add hubs here: name = "package.module:ProviderClass"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+datasetsearcher = ["templates/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

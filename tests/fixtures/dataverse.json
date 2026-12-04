@@ -1,0 +1,178 @@
+{
+ "provider": "dataverse",
+ "query": "\"inner speech\"",
+ "responses": [
+  {
+   "status": "OK",
+   "data": {
+    "q": "\"inner speech\"",
+    "total_count": 4,
+    "start": 0,
+    "spelling_alternatives": {},
+    "items": [
+     {
+      "name": "Data and materials for \u201cVarieties of Inner Speech and Creative Potential\u201d",
+      "type": "dataset",
+      "url": "https://doi.org/10.34894/399YLN",
+      "global_id": "doi:10.34894/399YLN",
+      "description": "Data and materials for the study \"Varieties of Inner Speech and Creative Potential\". The study explores the correlates between individual differences in the phenomenological properties and quality of inner speaking with psychometric tests of creative potential.",
+      "published_at": "2025-12-01T01:00:39Z",
+      "publisher": "DataverseNL Harvested Dataverse",
+      "citationHtml": "de Rooij, Alwin, 2025, \"Data and materials for &ldquo;Varieties of Inner Speech and Creative Potential&rdquo;\", <a href=\"https://doi.org/10.34894/399YLN\" target=\"_blank\">https://doi.org/10.34894/399YLN</a>, DataverseNL",
+      "identifier_of_dataverse": "dataverseNL_harvested",
+      "name_of_dataverse": "DataverseNL Harvested Dataverse",
+      "citation": "de Rooij, Alwin, 2025, \"Data and materials for \u201cVarieties of Inner Speech and Creative Potential\u201d\", https://doi.org/10.34894/399YLN, DataverseNL",
+      "publicationStatuses": [
+       "Published"
+      ],
+      "storageIdentifier": "s3://10.34894/399YLN",
+      "keywords": [
+       "Social Sciences",
+       "Tilburg University",
+       "Creative Potential"
+      ],
+      "subjects": [
+       ""
+      ],
+      "fileCount": 5,
+      "versionId": 592995,
+      "versionState": "RELEASED",
+      "createdAt": "2023-12-25T07:36:44Z",
+      "updatedAt": "2023-12-25T07:36:44Z",
+      "contacts": [
+       {
+        "name": "de Rooij, Alwin",
+        "affiliation": "Tilburg University"
+       }
+      ],
+      "publications": [
+       {
+        "citation": "de Rooij, A. (2022). Varieties of Inner Speech and Creative Potential. Imagination, Cognition and Personality.",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/02762366211070999"
+       }
+      ],
+      "producers": [
+       "Tilburg University"
+      ],
+      "authors": [
+       "de Rooij, Alwin"
+      ]
+     },
+     {
+      "name": "Data for \"Internal Dialogue, Creative Potential, and Creative Achievement\"",
+      "type": "dataset",
+      "url": "https://doi.org/10.34894/CDFBYA",
+      "global_id": "doi:10.34894/CDFBYA",
+      "description": "The data files for the study \"Internal Dialogue, Creative Potential, and Creative Achievement\". Data contain individual differences measure regarding internal dialogical activity, creative potential, and creative achievement.",
+      "published_at": "2025-12-01T01:00:41Z",
+      "publisher": "DataverseNL Harvested Dataverse",
+      "citationHtml": "de Rooij, Alwin, 2025, \"Data for &quot;Internal Dialogue, Creative Potential, and Creative Achievement&quot;\", <a href=\"https://doi.org/10.34894/CDFBYA\" target=\"_blank\">https://doi.org/10.34894/CDFBYA</a>, DataverseNL",
+      "identifier_of_dataverse": "dataverseNL_harvested",
+      "name_of_dataverse": "DataverseNL Harvested Dataverse",
+      "citation": "de Rooij, Alwin, 2025, \"Data for \"Internal Dialogue, Creative Potential, and Creative Achievement\"\", https://doi.org/10.34894/CDFBYA, DataverseNL",
+      "publicationStatuses": [
+       "Published"
+      ],
+      "storageIdentifier": "s3://10.34894/CDFBYA",
+      "keywords": [
+       "Social Sciences",
+       "Tilburg University",
+       "Creative Achievement"
+      ],
+      "subjects": [
+       ""
+      ],
+      "fileCount": 2,
+      "versionId": 594588,
+      "versionState": "RELEASED",
+      "createdAt": "2023-12-25T09:47:18Z",
+      "updatedAt": "2023-12-25T09:47:18Z",
+      "contacts": [
+       {
+        "name": "de Rooij, Alwin",
+        "affiliation": "Tilburg University, Tilburg School of Humanities and Digital Sciences, Department of Communication and Cognition"
+       }
+      ],
+      "publications": [
+       {
+        "citation": "De Rooij, A. (2023). Internal Dialogue, Creative Potential, and Creative Achievement. Imagination, Cognition and Personality."
+       }
+      ],
+      "producers": [
+       "Tilburg University"
+      ],
+      "authors": [
+       "de Rooij, Alwin"
+      ]
+     },
+     {
+      "name": "Data and materials for \u201cSpeaking to your Inner Muse: How Self-Regulation by Inner Speaking influences Confidence during Idea Evaluation\u201d",
+      "type": "dataset",
+      "url": "https://doi.org/10.34894/Z9X15F",
+      "global_id": "doi:10.34894/Z9X15F",
+      "description": "This page presents the experiment files (including informed consent, stimulus materials, questionnaires), analysis files, and data files used in an experiment about the effects of self-regulatory inner speaking on confidence during idea evaluation. The study was approved by the TSHD Research Ethics and Data Management Committee, Tilburg University. Reference: 2020.045a.",
+      "published_at": "2025-12-01T01:00:29Z",
+      "publisher": "DataverseNL Harvested Dataverse",
+      "citationHtml": "de Rooij, Alwin, 2025, \"Data and materials for &ldquo;Speaking to your Inner Muse: How Self-Regulation by Inner Speaking influences Confidence during Idea Evaluation&rdquo;\", <a href=\"https://doi.org/10.34894/Z9X15F\" target=\"_blank\">https://doi.org/10.34894/Z9X15F</a>, DataverseNL",
+      "identifier_of_dataverse": "dataverseNL_harvested",
+      "name_of_dataverse": "DataverseNL Harvested Dataverse",
+      "citation": "de Rooij, Alwin, 2025, \"Data and materials for \u201cSpeaking to your Inner Muse: How Self-Regulation by Inner Speaking influences Confidence during Idea Evaluation\u201d\", https://doi.org/10.34894/Z9X15F, DataverseNL",
+      "publicationStatuses": [
+       "Published"
+      ],
+      "storageIdentifier": "s3://10.34894/Z9X15F",
+      "keywords": [
+       "Social Sciences",
+       "Tilburg University",
+       "Creativity"
+      ],
+      "subjects": [
+       ""
+      ],
+      "fileCount": 8,
+      "versionId": 601066,
+      "versionState": "RELEASED",
+      "createdAt": "2023-12-25T18:40:51Z",
+      "updatedAt": "2023-12-25T18:40:51Z",
+      "contacts": [
+       {
+        "name": "de Rooij, Alwin",
+        "affiliation": "Tilburg University, Tilburg School of Humanities and Digital Sciences, Department of Communication and Cognition"
+       }
+      ],
+      "publications": [
+       {
+        "citation": "de Rooij, A. (2022). Speaking to your Inner Muse: How Self-Regulation by Inner Speaking influences Confidence during Idea Evaluation. Creativity Research Journal, accepted."
+       }
+      ],
+      "producers": [
+       "Tilburg University"
+      ],
+      "authors": [
+       "de Rooij, Alwin"
+      ]
+     }
+    ],
+    "count_in_response": 4
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 4,
+  "first": {
+   "provider": "dataverse",
+   "id": "doi:10.34894/399YLN",
+   "title": "Data and materials for \u201cVarieties of Inner Speech and Creative Potential\u201d",
+   "url": "https://doi.org/10.34894/399YLN",
+   "text": "Data and materials for the study \"Varieties of Inner Speech and Creative Potential\". The study explores the correlates between individual differences in the phenomenological properties and quality of inner speaking with psychometric tests of creative potential. Social Sciences Tilburg University Creative Potential",
+   "kind": "dataset",
+   "extra": {
+    "published": "2025-12-01T01:00:39Z",
+    "dataverse": "DataverseNL Harvested Dataverse",
+    "doi": "doi:10.34894/399YLN"
+   }
+  }
+ }
+}

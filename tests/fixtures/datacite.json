@@ -1,0 +1,323 @@
+{
+ "provider": "datacite",
+ "query": "\"inner speech\"",
+ "responses": [
+  {
+   "data": [
+    {
+     "id": "10.14457/tu.the.2018.1458",
+     "type": "dois",
+     "attributes": {
+      "doi": "10.14457/tu.the.2018.1458",
+      "identifiers": [],
+      "creators": [
+       {
+        "affiliation": [],
+        "name": "Thiranun Plobyon",
+        "nameIdentifiers": []
+       }
+      ],
+      "titles": [
+       {
+        "title": "The inner speech usage by Thai learners of English"
+       }
+      ],
+      "publisher": "Thammasat University",
+      "container": {},
+      "publicationYear": 2018,
+      "subjects": [
+       {
+        "subject": "Inner speech"
+       },
+       {
+        "subject": "Inner speech as dialogic"
+       },
+       {
+        "subject": "Condensed inner speech"
+       }
+      ],
+      "contributors": [
+       {
+        "nameType": "Personal",
+        "affiliation": [],
+        "givenName": "Advisor",
+        "familyName": "Pornsiri Singhapreecha",
+        "name": "Pornsiri Singhapreecha, Advisor",
+        "nameIdentifiers": [],
+        "contributorType": "Researcher"
+       }
+      ],
+      "dates": [
+       {
+        "date": "2018",
+        "dateType": "Issued"
+       }
+      ],
+      "language": null,
+      "types": {
+       "schemaOrg": "Dataset",
+       "resourceTypeGeneral": "Dataset",
+       "citeproc": "dataset",
+       "bibtex": "misc",
+       "ris": "DATA",
+       "resourceType": "Dataset"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [],
+      "descriptions": [
+       {
+        "descriptionType": "Abstract",
+        "description": "Inner speech was firstly introduced to the linguistics world by Lev Vygotsky as a form of internalized language in one\u2019s mind or silence speaking. Inner speech has been studied in many fields such as psychology and cognitive neuroscience. However, inner speech has received less attention in the area of second language acquisition. In this study, inner speech in L2 English was investigated among Thai learners of English including government officers, law university students and graduate students. The aims of this research were to find out if the advanced Thai learners of English used English inner speech more than the less proficient Thai learners of English, and to compare the results with Asano\u2019s (2016) findings, which suggest a consistency between more/less usage of inner speech with more/less proficient L2 learners. A questionnaire consisting of 28 items, which constituted 4 factors (Dialogic, Condensed, Inner Speech with Other People, and Evaluative/Motivational) adapted from McCarthy-Jones &amp; Fernyhough (2011) was employed to collect data from 58 participants. Results from t-test analyses revealed only one significant difference between the two groups\u2019 ratings, i.e. the intermediate learners used English inner speech by means of brief phrases at a greater significant rate than the advanced learners (t (2, 56) = -3.288, p &lt; .003). Overall, based on the numerical data, the intermediate group used inner speech more than the advanced group and their usage occurred in a greater variety. These results are different from Asano\u2019s but quite similar, in substance, to Robson &amp; Young (2007) who found disagreement and agreement with inner speech usage among students with a high GPA and a lower GPA, respectively. The current study recommends that further studies examine L2 proficiency and GPA to ascertain if these factors affect inner speech usage."
+       }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "url": "http://doi.nrct.go.th/?page=resolve_doi&resolve_doi=10.14457/TU.the.2018.1458",
+      "contentUrl": null,
+      "metadataVersion": 0,
+      "schemaVersion": null,
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 0,
+      "downloadCount": 0,
+      "referenceCount": 0,
+      "citationCount": 0,
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2020-02-20T06:45:34Z",
+      "registered": "2020-02-20T06:45:35Z",
+      "published": null,
+      "updated": "2020-07-31T15:17:15Z"
+     },
+     "relationships": {
+      "client": {
+       "data": {
+        "id": "nrct.db1",
+        "type": "clients"
+       }
+      }
+     }
+    },
+    {
+     "id": "10.18112/openneuro.ds003625.v1.0.0",
+     "type": "dois",
+     "attributes": {
+      "doi": "10.18112/openneuro.ds003625.v1.0.0",
+      "identifiers": [],
+      "creators": [
+       {
+        "affiliation": [],
+        "name": "Nieto Nicol\u00e1s",
+        "nameIdentifiers": []
+       },
+       {
+        "nameType": "Personal",
+        "affiliation": [],
+        "givenName": "Victoria",
+        "familyName": "Peterson",
+        "name": "Peterson, Victoria",
+        "nameIdentifiers": []
+       },
+       {
+        "nameType": "Personal",
+        "affiliation": [],
+        "givenName": "Hugo",
+        "familyName": "Rufiner",
+        "name": "Rufiner, Hugo",
+        "nameIdentifiers": []
+       }
+      ],
+      "titles": [
+       {
+        "lang": "en-us",
+        "title": "Inner Speech"
+       }
+      ],
+      "publisher": "Openneuro",
+      "container": {},
+      "publicationYear": 2021,
+      "subjects": [],
+      "contributors": [],
+      "dates": [
+       {
+        "date": "2021",
+        "dateType": "Issued"
+       }
+      ],
+      "language": null,
+      "types": {
+       "schemaOrg": "Dataset",
+       "resourceTypeGeneral": "Dataset",
+       "citeproc": "dataset",
+       "bibtex": "misc",
+       "ris": "DATA",
+       "resourceType": "fMRI"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [],
+      "descriptions": [],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "url": "https://openneuro.org/datasets/ds003625/versions/1.0.0",
+      "contentUrl": null,
+      "metadataVersion": 0,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 0,
+      "downloadCount": 0,
+      "referenceCount": 0,
+      "citationCount": 0,
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2021-04-17T13:45:08Z",
+      "registered": "2021-04-17T13:45:09Z",
+      "published": null,
+      "updated": "2021-04-17T13:45:09Z"
+     },
+     "relationships": {
+      "client": {
+       "data": {
+        "id": "sul.openneuro",
+        "type": "clients"
+       }
+      }
+     }
+    },
+    {
+     "id": "10.18112/openneuro.ds003626.v1.0.0",
+     "type": "dois",
+     "attributes": {
+      "doi": "10.18112/openneuro.ds003626.v1.0.0",
+      "identifiers": [],
+      "creators": [
+       {
+        "nameType": "Personal",
+        "name": "Nieto Nicol\u00e1s",
+        "affiliation": [],
+        "nameIdentifiers": []
+       },
+       {
+        "nameType": "Personal",
+        "name": "Victoria Peterson",
+        "affiliation": [],
+        "nameIdentifiers": []
+       },
+       {
+        "nameType": "Personal",
+        "name": "Hugo Rufiner",
+        "affiliation": [],
+        "nameIdentifiers": []
+       }
+      ],
+      "titles": [
+       {
+        "title": "Inner Speech"
+       }
+      ],
+      "publisher": "OpenNeuro",
+      "container": {},
+      "publicationYear": 2021,
+      "subjects": [],
+      "contributors": [],
+      "dates": [
+       {
+        "date": "2021",
+        "dateType": "Issued"
+       }
+      ],
+      "language": null,
+      "types": {
+       "schemaOrg": "Dataset",
+       "resourceTypeGeneral": "Dataset",
+       "citeproc": "dataset",
+       "bibtex": "misc",
+       "ris": "DATA",
+       "resourceType": "eeg"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [],
+      "descriptions": [],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "url": "https://openneuro.org/datasets/ds003626/versions/1.0.0",
+      "contentUrl": null,
+      "metadataVersion": 1,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 0,
+      "downloadCount": 0,
+      "referenceCount": 0,
+      "citationCount": 0,
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2021-04-17T19:47:38Z",
+      "registered": "2021-04-17T19:47:39Z",
+      "published": null,
+      "updated": "2026-05-29T18:06:01Z"
+     },
+     "relationships": {
+      "client": {
+       "data": {
+        "id": "sul.openneuro",
+        "type": "clients"
+       }
+      }
+     }
+    }
+   ],
+   "meta": {
+    "total": 77,
+    "totalPages": 16
+   },
+   "links": {
+    "self": "https://api.datacite.org/dois?query=%22inner+speech%22&page%5Bsize%5D=5&page%5Bcursor%5D=1&disable-facets=true&resource-type-id=dataset",
+    "next": "https://api.datacite.org/dois?disable-facets=true&page%5Bcursor%5D=MTYxODk0NjI4ODAwMCwxMC4xODExMi9vcGVubmV1cm8uZHMwMDM2MjYudjEuMC4y&page%5Bsize%5D=5&query=%22inner+speech%22&resource-type-id=dataset"
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": false,
+  "total": 77,
+  "first": {
+   "provider": "datacite",
+   "id": "10.14457/tu.the.2018.1458",
+   "title": "The inner speech usage by Thai learners of English",
+   "url": "https://doi.org/10.14457/tu.the.2018.1458",
+   "text": "Inner speech was firstly introduced to the linguistics world by Lev Vygotsky as a form of internalized language in one\u2019s mind or silence speaking. Inner speech has been studied in many fields such as psychology and cognitive neuroscience. However, inner speech has received less attention in the area of second language acquisition. In this study, inner speech in L2 English was investigated among Thai learners of English including government officers, law university students and graduate students. The aims of this research were to find out if the advanced Thai learners of English used English inner speech more than the less proficient Thai learners of English, and to compare the results with Asano\u2019s (2016) findings, which suggest a consistency between more/less usage of inner speech with more/less proficient L2 learners. A questionnaire consisting of 28 items, which constituted 4 factors (Dialogic, Condensed, Inner Speech with Other People, and Evaluative/Motivational) adapted from McCarthy-Jones &amp; Fernyhough (2011) was employed to collect data from 58 participants. Results from t-test analyses revealed only one significant difference between the two groups\u2019 ratings, i.e. the intermediate learners used English inner speech by means of brief phrases at a greater significant rate than the advanced learners (t (2, 56) = -3.288, p &lt; .003). Overall, based on the numerical data, the intermediate group used inner speech more than the advanced group and their usage occurred in a greater variety. These results are different from Asano\u2019s but quite similar, in substance, to Robson &amp; Young (2007) who found disagreement and agreement with inner speech usage among students with a high GPA and a lower GPA, respectively. The current study recommends that further studies examine L2 proficiency and GPA to ascertain if these factors affect inner speech usage. Inner speech Inner speech as dialogic Condensed inner speech publisher: Thammasat University",
+   "kind": "dataset",
+   "extra": {
+    "publisher": "Thammasat University",
+    "year": 2018,
+    "created": "2020-02-20T06:45:34Z",
+    "doi": "10.14457/tu.the.2018.1458"
+   }
+  }
+ }
+}

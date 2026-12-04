@@ -1,0 +1,52 @@
+# A search for DatasetSearcher. Check it with `dsearch plan <this file>`,
+# run it with `dsearch run <this file>`. Machine settings (keys, paths,
+# limits) live in config.yaml, not here.
+name: NAME
+description: What this search is for, and when it was written.
+
+# Which providers: every enabled provider of these kinds (datasets, papers, code) ...
+kind: datasets
+# ... plus, minus (false) or tuned per provider. `dsearch providers -v` lists
+# them and their options. Generic per-provider settings:
+#   use_terms: false        do not send the find/also phrases (only queries)
+#   queries: [...]          extra queries sent as written; braces work here too
+#   deep: false             skip this provider's file / full-text reading in deep runs
+#   cap: 200                most records per query
+providers: {}
+#  github: false
+
+# Variants generated for every phrase, rendered per provider (quotes, OR, wildcards).
+# These are the defaults: leave the block out unless you change one.
+variants:
+  plural: true        # speech -> speeches; phonemes -> phoneme
+  separators: true    # self-talk / self talk / selftalk
+  spelling: true      # verbalise / verbalize
+  wildcard: false     # also send stem* where the provider allows it
+  families: true      # also accept silently, articulation, ... when screening hits
+
+# What to look for, as concepts: one row of synonyms per concept. A word from
+# every row is combined into a phrase ("covert speech") and sent; screening
+# also finds the row words up to `within` words apart, in any order and form
+# ("spoke covertly"). A row item with a * or, in the first row, a space is
+# only used in screening. {a,b} gives alternatives and {,x} makes x optional;
+# quote an item that starts with {. A trailing * is a wildcard.
+find:
+  - [inner, covert, silent]
+  - [speech, naming]
+within: 4
+# Stand-alone phrases, sent and screened as written.
+also: [self-talk]
+# Combinations to leave out.
+not: []
+# A phrase that contains a shorter sent one ("inner speech task" and "inner
+# speech") is not sent itself; dsearch plan lists these.
+
+# Local filters applied to the hits after fetching (any | all | none | at_least with n).
+filters: []
+#  - {mode: none, terms: [EEG]}
+
+keep: all     # all: every hit; matched: only hits whose own text has a phrase or row words near each other
+# The one switch for a thorough run (or --deep / --no-deep on the command line):
+# read files / full text where a provider can.
+# Deep runs are saved as NAME-deep, apart from quick ones.
+deep: false

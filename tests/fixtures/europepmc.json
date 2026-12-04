@@ -1,0 +1,495 @@
+{
+ "provider": "europepmc",
+ "query": "\"inner speech\" AND fMRI",
+ "responses": [
+  {
+   "version": "6.9",
+   "hitCount": 785,
+   "nextCursorMark": "AoIIQDewQyg1MjUyNDQ5OQ==",
+   "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22inner+speech%22+AND+fMRI&cursorMark=AoIIQDewQyg1MjUyNDQ5OQ%3D%3D&resultType=core&format=json",
+   "request": {
+    "queryString": "\"inner speech\" AND fMRI",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 25,
+    "sort": "",
+    "synonym": false
+   },
+   "resultList": {
+    "result": [
+     {
+      "id": "42848831",
+      "source": "MED",
+      "pmid": "42848831",
+      "pmcid": "PMC13649140",
+      "fullTextIdList": {
+       "fullTextId": [
+        "PMC13649140"
+       ]
+      },
+      "doi": "10.1371/journal.pone.0339756",
+      "title": "Energy landscape and dynamic state modeling for schizophrenia biomarker extraction in task-based fMRI.",
+      "authorString": "Allen JD, Hong E, Choa FS.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Allen JD",
+         "lastName": "Allen",
+         "firstName": "Janerra D",
+         "initials": "JD",
+         "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0246-9235"
+         },
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Johns Hopkins University Applied Physics Lab, Laurel, Maryland, United States of America."
+           },
+           {
+            "affiliation": "Department of Computer Science and Electrical Engineering, University of Maryland Baltimore County, Baltimore, Maryland, United States of America."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Hong E",
+         "lastName": "Hong",
+         "firstName": "Elliot",
+         "initials": "E",
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Department of Psychiatry and Behavioral Sciences, UT Health, Houston, Texas, United States of America."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Choa FS",
+         "lastName": "Choa",
+         "firstName": "Fow-Sen",
+         "initials": "FS",
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Department of Computer Science and Electrical Engineering, University of Maryland Baltimore County, Baltimore, Maryland, United States of America."
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "authorIdList": {
+       "authorId": [
+        {
+         "type": "ORCID",
+         "value": "0000-0003-0246-9235"
+        }
+       ]
+      },
+      "journalInfo": {
+       "issue": "10",
+       "volume": "21",
+       "journalIssueId": 4275831,
+       "dateOfPublication": "2026 ",
+       "monthOfPublication": 0,
+       "yearOfPublication": 2026,
+       "journal": {
+        "medlineAbbreviation": "PLoS One",
+        "title": "PloS one",
+        "essn": "1932-6203",
+        "issn": "1932-6203",
+        "nlmid": "101285081",
+        "isoabbreviation": "PLoS One"
+       },
+       "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "e0339756",
+      "abstractText": "Task-based functional magnetic resonance imaging (fMRI) examines how the brain dynamically responds to cognitive and perceptual demands, offering complementary insight beyond traditional activation-based analyses in schizophrenia. Prior task-based fMRI studies have identified reduced functional connectivity within auditory and associated cortical areas. In this study, we investigated task-evoked functional connectivity and brain state dynamics in 25 healthy controls, 23 patients with schizophrenia experiencing auditory verbal hallucinations (AVH+), and 23 patients without hallucinations (AVH-). Participants completed multiple auditory paradigms, including word lists, sentence lists, and reverse speech. The most robust connectivity differences emerged during the word list task, where cluster-level analyses revealed distinct network interaction patterns differentiating controls, AVH\u2009+\u2009, and AVH-patients. Energy landscape modeling further demonstrated altered stability and organization of brain states in both patient groups, with the largest deviations observed in AVH+ individuals. These alterations point to dysregulated neural dynamics linked to hallucination vulnerability. Overall, the results show that task-based fMRI sensitively captures disruptions in functional connectivity and brain state stability relevant to auditory hallucinations, underscoring its value for characterizing network-level mechanisms underlying perceptual disturbances in schizophrenia.",
+      "affiliation": "Johns Hopkins University Applied Physics Lab, Laurel, Maryland, United States of America.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+       "pubType": [
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+       ]
+      },
+      "grantsList": {
+       "grant": [
+        {
+         "agency": "NIMH NIH HHS",
+         "acronym": "MH",
+         "grantId": "R01 MH116948",
+         "orderIn": 0
+        },
+        {
+         "agency": "NIMH NIH HHS",
+         "acronym": "MH",
+         "grantId": "R01 MH133812",
+         "orderIn": 0
+        }
+       ]
+      },
+      "meshHeadingList": {
+       "meshHeading": [
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Brain",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "DG",
+            "qualifierName": "diagnostic imaging"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "PP",
+            "qualifierName": "physiopathology"
+           }
+          ]
+         }
+        },
+        {
+         "majorTopic_YN": "N",
+         "descriptorName": "Humans"
+        },
+        {
+         "majorTopic_YN": "Y",
+         "descriptorName": "Hallucinations",
+         "meshQualifierList": {
+          "meshQualifier": [
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "DG",
+            "qualifierName": "diagnostic imaging"
+           },
+           {
+            "majorTopic_YN": "N",
+            "abbreviation": "PP",
+            "qualifierName": "physiopathology"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "chemicalList": {
+       "chemical": [
+        {
+         "name": "Biomarkers",
+         "registryNumber": "0"
+        }
+       ]
+      },
+      "subsetList": {
+       "subset": [
+        {
+         "code": "IM",
+         "name": "Index Medicus"
+        }
+       ]
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Subscription required",
+         "availabilityCode": "S",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.1371/journal.pone.0339756"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "html",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC13649140"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "pdf",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC13649140?pdf=render"
+        }
+       ]
+      },
+      "commentCorrectionList": {
+       "commentCorrection": [
+        {
+         "source": "PPR",
+         "id": "PPR1270802",
+         "type": "Preprint in",
+         "note": "Link created based on a title-first author match",
+         "orderIn": 10002
+        }
+       ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-10-08",
+      "dateOfCreation": "2026-10-08",
+      "dateOfRevision": "2026-11-19",
+      "electronicPublicationDate": "2026-10-08",
+      "firstPublicationDate": "2026-10-08",
+      "firstIndexDate": "2026-10-16",
+      "fullTextReceivedDate": "2026-10-09",
+      "hasEvaluations": "N"
+     },
+     {
+      "id": "PPR1361610",
+      "source": "PPR",
+      "doi": "10.20944/preprints202611.0642.v1",
+      "title": "Neuroimaging Correlates of Distinct Phenomenological Subtypes of Auditory Verbal Hallucinations in Schizophrenia: A Critical Review of fMRI and Structural Connectivity Evidence",
+      "authorString": "Vasanthkumar SKS.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Vasanthkumar SKS",
+         "lastName": "Vasanthkumar",
+         "firstName": "Sushil Kumar Sompur",
+         "initials": "SKS"
+        }
+       ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Auditory verbal hallucinations (AVH) affect most people with schizophrenia and persist in a substantial minority despite adequate antipsychotic treatment, including clozapine. Three decades of neuroimaging have nonetheless failed to converge on a single neural substrate. This critical review tests the hypothesis that this inconsistency partly reflects unmodelled phenomenological heterogeneity. We synthesised functional MRI and structural/diffusion connectivity studies of AVH in schizophrenia-spectrum disorders, separated hallucination-state from trait designs, and mapped each finding onto empirically derived phenomenological subtypes using three explicit evidence tiers. State studies converge on speech-production and speech-perception systems, with left inferior frontal and right middle temporal activation preceding onset by 6\u20139 s, whereas trait studies converge on reduced left superior and middle temporal engagement. Arcuate fasciculus findings diverge by metric and segment: anisotropy and magnetisation transfer increase in whole-tract studies, decrease in segment-resolved analyses, and tract length rises with severity. Provisional subtype-specific signals emerge: parahippocampal deactivation before memory-replay experiences; right inferior frontal lateralisation tracking negative valence in low-complexity, commanding voices; reduced temporal-to-frontal effective connectivity in inner-speech-type hallucinations; and associative rather than primary auditory generators in deafferentation-related hallucinosis. Direct imaging comparisons within phenomenologically defined subtypes remain almost entirely absent. We propose a subtype\u2013substrate framework and a research programme combining structured phenomenology, within-subject state and trait acquisition, segment-resolved diffusion modelling and stratified neuromodulation as the most tractable route to resolving the field\u2019s inconsistencies and to mechanism-targeted treatment.",
+      "pubTypeList": {
+       "pubType": [
+        "Preprint"
+       ]
+      },
+      "bookOrReportDetails": {
+       "publisher": "Preprints.org",
+       "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Free",
+         "availabilityCode": "F",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.20944/preprints202611.0642.v1"
+        }
+       ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-10",
+      "firstPublicationDate": "2026-11-06",
+      "firstIndexDate": "2026-11-10",
+      "versionList": {
+       "version": [
+        {
+         "id": "PPR1361610",
+         "source": "PPR",
+         "versionNumber": 1,
+         "firstPublishDate": "2026-11-06",
+         "pubTypeList": {
+          "pubType": [
+           "preprint"
+          ]
+         },
+         "hasEvaluations": "N"
+        }
+       ]
+      },
+      "versionNumber": 1,
+      "hasEvaluations": "N"
+     },
+     {
+      "id": "42148316",
+      "source": "MED",
+      "pmid": "42148316",
+      "pmcid": "PMC13176268",
+      "fullTextIdList": {
+       "fullTextId": [
+        "PMC13176268"
+       ]
+      },
+      "doi": "10.3389/fnhum.2026.1812507",
+      "title": "Cortical activity increases in speech motor areas as a function of the subjective loudness of inner speech.",
+      "authorString": "Cohen BH, Zhang B.",
+      "authorList": {
+       "author": [
+        {
+         "fullName": "Cohen BH",
+         "lastName": "Cohen",
+         "firstName": "Barry H",
+         "initials": "BH",
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Department of Applied Psychology, Steinhardt School of Culture, Education, and Human Development, New York University, New York, NY, United States."
+           }
+          ]
+         }
+        },
+        {
+         "fullName": "Zhang B",
+         "lastName": "Zhang",
+         "firstName": "Bin",
+         "initials": "B",
+         "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+           {
+            "affiliation": "Mind Tune Psychology, Shenzhen, China."
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "dataLinksTagsList": {
+       "dataLinkstag": [
+        "altmetrics"
+       ]
+      },
+      "journalInfo": {
+       "volume": "20",
+       "journalIssueId": 4118134,
+       "dateOfPublication": "2026 ",
+       "monthOfPublication": 0,
+       "yearOfPublication": 2026,
+       "journal": {
+        "medlineAbbreviation": "Front Hum Neurosci",
+        "title": "Frontiers in human neuroscience",
+        "essn": "1662-5161",
+        "issn": "1662-5161",
+        "nlmid": "101477954",
+        "isoabbreviation": "Front Hum Neurosci"
+       },
+       "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1812507",
+      "abstractText": "<h4>Introduction</h4>Inner speech, sometimes referred to as an inner monologue or silent verbal thinking, is a common mental phenomenon, often experienced as a faint auditory image of words as spoken in one's own or a more generic voice. Brain-scanning research has shown that inner speech activates many of the same cortical areas responsible for spoken speech. This neural overlap has been leveraged with considerable success recently to decode the content of inner speech from cortical activity using cutting-edge data-analytic methods so that totally paralyzed patients can communicate. The hypothesis underlying the current study is that efforts to create subjectively louder inner speech will be associated with greater neural activity in cortical areas associated with overt speech.<h4>Methods</h4>While they were situated in an MRI scanner, we asked eight participants to repeat simple syllables as either soft or loud inner speech in a randomized order. For comparison purposes, the inner speech trials were followed by participants listening to a recording of the same syllables they made earlier, and a phase during which they repeated those syllables aloud.<h4>Results</h4>As expected, we found significantly greater neural activity in cortical areas associated with speech motor activity during loud as compared to soft inner speech. We also that found greater suppression of neural activity in auditory perception areas was associated with louder inner speech.<h4>Discussion</h4>The results are discussed with respect to their implications for the identification of inner speech in totally paralyzed individuals and the possibility of using neurofeedback to reduce the volume of negative inner speech.",
+      "affiliation": "Department of Applied Psychology, Steinhardt School of Culture, Education, and Human Development, New York University, New York, NY, United States.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+       "pubType": [
+        "research-article",
+        "Journal Article"
+       ]
+      },
+      "keywordList": {
+       "keyword": [
+        "fMRI",
+        "auditory cortex",
+        "Supplementary Motor Area"
+       ]
+      },
+      "fullTextUrlList": {
+       "fullTextUrl": [
+        {
+         "availability": "Subscription required",
+         "availabilityCode": "S",
+         "documentStyle": "doi",
+         "site": "DOI",
+         "url": "https://doi.org/10.3389/fnhum.2026.1812507"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "html",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC13176268"
+        },
+        {
+         "availability": "Open access",
+         "availabilityCode": "OA",
+         "documentStyle": "pdf",
+         "site": "Europe_PMC",
+         "url": "https://europepmc.org/articles/PMC13176268?pdf=render"
+        }
+       ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-05-18",
+      "dateOfCreation": "2026-05-18",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-05-01",
+      "firstPublicationDate": "2026-05-01",
+      "firstIndexDate": "2026-05-19",
+      "fullTextReceivedDate": "2026-05-20",
+      "hasEvaluations": "N"
+     }
+    ]
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 785,
+  "first": {
+   "provider": "europepmc",
+   "id": "PMC13649140",
+   "title": "Energy landscape and dynamic state modeling for schizophrenia biomarker extraction in task-based fMRI.",
+   "url": "https://europepmc.org/article/MED/42848831",
+   "text": "Task-based functional magnetic resonance imaging (fMRI) examines how the brain dynamically responds to cognitive and perceptual demands, offering complementary insight beyond traditional activation-based analyses in schizophrenia. Prior task-based fMRI studies have identified reduced functional connectivity within auditory and associated cortical areas. In this study, we investigated task-evoked functional connectivity and brain state dynamics in 25 healthy controls, 23 patients with schizophrenia experiencing auditory verbal hallucinations (AVH+), and 23 patients without hallucinations (AVH-). Participants completed multiple auditory paradigms, including word lists, sentence lists, and reverse speech. The most robust connectivity differences emerged during the word list task, where cluster-level analyses revealed distinct network interaction patterns differentiating controls, AVH + , and AVH-patients. Energy landscape modeling further demonstrated altered stability and organization of brain states in both patient groups, with the largest deviations observed in AVH+ individuals. These alterations point to dysregulated neural dynamics linked to hallucination vulnerability. Overall, the results show that task-based fMRI sensitively captures disruptions in functional connectivity and brain state stability relevant to auditory hallucinations, underscoring its value for characterizing network-level mechanisms underlying perceptual disturbances in schizophrenia. ",
+   "kind": "paper",
+   "extra": {
+    "pmcid": "PMC13649140",
+    "pmid": "42848831",
+    "doi": "10.1371/journal.pone.0339756",
+    "year": "2026",
+    "open_access": true
+   }
+  }
+ }
+}

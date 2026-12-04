@@ -1,0 +1,1283 @@
+{
+ "provider": "openalex",
+ "query": "\"inner speech\" AND fMRI",
+ "responses": [
+  {
+   "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 2816,
+    "db_response_time_ms": 66,
+    "page": null,
+    "per_page": 25,
+    "next_cursor": "Ils0OC4yNjUzNjYsIDE3NTQwMDY0MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDQxMzI1NzYwNyddIg==",
+    "groups_count": null,
+    "x_query": {
+     "oql": "get works with (stemmed \"inner speech\" AND fMRI) in the title, abstract, or full text",
+     "x_new_oql": "get works with (stemmed \"inner speech\" AND fMRI) in the title, abstract, or full text",
+     "oqo": {
+      "get_rows": "works",
+      "filter_rows": [
+       {
+        "column_id": "fulltext.search",
+        "value": "\"inner speech\"",
+        "operator": "has"
+       },
+       {
+        "column_id": "fulltext.search",
+        "value": "fMRI",
+        "operator": "has"
+       }
+      ]
+     },
+     "url": "/works?filter=fulltext.search:%22inner speech%22,fulltext.search:fMRI&per_page=25&cursor=%2A",
+     "order": "best matches first",
+     "order_default": true
+    },
+    "cost_usd": 0.001
+   },
+   "results": [
+    {
+     "id": "https://openalex.org/W2736814452",
+     "doi": null,
+     "title": "A neurocognitive network for reading, semantic decision and inner speech: Path analysis of fMRI data in normal and Schizophrenic subjects",
+     "display_name": "A neurocognitive network for reading, semantic decision and inner speech: Path analysis of fMRI data in normal and Schizophrenic subjects",
+     "alternate_titles": [],
+     "relevance_score": 60.047016,
+     "publication_year": 1997,
+     "publication_date": "1997-01-01",
+     "publication_date_precision": "year",
+     "ids": {
+      "openalex": "https://openalex.org/W2736814452",
+      "mag": "2736814452"
+     },
+     "language": "en",
+     "primary_location": {
+      "id": "pmh:oai:kclpure.kcl.ac.uk:publications/6ed7aaf2-4c6b-42b8-bd5d-61c85c4df923",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://kclpure.kcl.ac.uk/portal/en/publications/6ed7aaf2-4c6b-42b8-bd5d-61c85c4df923",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306400216",
+       "display_name": "Research Portal (King's College London)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I183935753",
+       "host_organization_name": "King's College London",
+       "host_organization_lineage": [
+        "https://openalex.org/I183935753"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Bullmore, E T, Horwitz, B, Curtis, V A, Morris, R, McGuire, P, Sharma, T, Williams, S, Murray, R & Brammer, M 1997, 'A neurocognitive network for reading, semantic decision and inner speech: Path analysis of fMRI data in normal and Schizophrenic subjects', Society for Neuroscience Abstracts, vol. 23, no. 1-2, pp. 2227.",
+      "raw_type": "info:eu-repo/semantics/publishedVersion"
+     },
+     "parent_works": [],
+     "lineage": [
+      "https://openalex.org/W2736814452"
+     ],
+     "child_works_count": 0,
+     "pull_notice_works": [],
+     "type": "article",
+     "is_traditional": true,
+     "indexed_in": [],
+     "open_access": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+     },
+     "authorships": [
+      {
+       "author_position": "first",
+       "author": {
+        "id": "https://openalex.org/A5041538919",
+        "display_name": "Edward Thomas Bullmore",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-8955-8283",
+        "observed_orcids": [
+         "https://orcid.org/0000-0002-8955-8283"
+        ]
+       },
+       "acted_on_behalf_of": [],
+       "institutions": [],
+       "countries": [],
+       "is_corresponding": false,
+       "contributor_roles": [],
+       "raw_author_name": "Bullmore, E T",
+       "raw_affiliation_strings": [],
+       "raw_orcid": null,
+       "affiliations": []
+      },
+      {
+       "author_position": "middle",
+       "author": {
+        "id": "https://openalex.org/A5014663878",
+        "display_name": "Barry Horwitz",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-0810-992X",
+        "observed_orcids": [
+         "https://orcid.org/0000-0002-0810-992X"
+        ]
+       },
+       "acted_on_behalf_of": [],
+       "institutions": [],
+       "countries": [],
+       "is_corresponding": false,
+       "contributor_roles": [],
+       "raw_author_name": "Horwitz, B",
+       "raw_affiliation_strings": [],
+       "raw_orcid": null,
+       "affiliations": []
+      },
+      {
+       "author_position": "middle",
+       "author": {
+        "id": "https://openalex.org/A5080062547",
+        "display_name": "Vivienne A. Curtis",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0001-5976-525X",
+        "observed_orcids": [
+         "https://orcid.org/0000-0001-5976-525X"
+        ]
+       },
+       "acted_on_behalf_of": [],
+       "institutions": [],
+       "countries": [],
+       "is_corresponding": false,
+       "contributor_roles": [],
+       "raw_author_name": "Curtis, V A",
+       "raw_affiliation_strings": [],
+       "raw_orcid": null,
+       "affiliations": []
+      }
+     ],
+     "institutions": [],
+     "countries_distinct_count": 0,
+     "institutions_distinct_count": 0,
+     "corresponding_author_ids": [],
+     "corresponding_institution_ids": [],
+     "apc_list": null,
+     "apc_paid": null,
+     "fwci": 1.6245,
+     "is_authors_truncated": false,
+     "has_fulltext": false,
+     "cited_by_count": 3,
+     "reviewed_by_count": 0,
+     "citation_normalized_percentile": {
+      "value": 0.81679982,
+      "is_in_top_1_percent": false,
+      "is_in_top_10_percent": false
+     },
+     "cited_by_percentile_year": {
+      "min": 64,
+      "max": 67
+     },
+     "biblio": {
+      "volume": "23",
+      "issue": "1-2",
+      "first_page": null,
+      "last_page": null
+     },
+     "is_retracted": false,
+     "is_pulled": false,
+     "is_paratext": false,
+     "is_xpac": false,
+     "primary_topic": {
+      "id": "https://openalex.org/T10103",
+      "display_name": "Reading and Literacy Development",
+      "score": 0.4494999945163727,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3204",
+       "display_name": "Developmental and Educational Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     "topics": [
+      {
+       "id": "https://openalex.org/T10103",
+       "display_name": "Reading and Literacy Development",
+       "score": 0.4494999945163727,
+       "subfield": {
+        "id": "https://openalex.org/subfields/3204",
+        "display_name": "Developmental and Educational Psychology"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T10023",
+       "display_name": "Schizophrenia research and treatment",
+       "score": 0.3156999945640564,
+       "subfield": {
+        "id": "https://openalex.org/subfields/2738",
+        "display_name": "Psychiatry and Mental health"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T10465",
+       "display_name": "Neurobiology of Language and Bilingualism",
+       "score": 0.19120000302791595,
+       "subfield": {
+        "id": "https://openalex.org/subfields/2805",
+        "display_name": "Cognitive Neuroscience"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/28",
+        "display_name": "Neuroscience"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "id": "https://openalex.org/keywords/reading",
+       "display_name": "reading",
+       "score": 0.6800000071525574
+      },
+      {
+       "id": "https://openalex.org/keywords/semantic-judgment",
+       "display_name": "semantic judgment",
+       "score": 0.9850000143051147
+      },
+      {
+       "id": "https://openalex.org/keywords/inner-speech",
+       "display_name": "inner speech",
+       "score": 0.996999979019165
+      }
+     ],
+     "concepts": [
+      {
+       "id": "https://openalex.org/C172467417",
+       "wikidata": "https://www.wikidata.org/wiki/Q1670397",
+       "display_name": "Neurocognitive",
+       "level": 3,
+       "score": 0.6837097406387329
+      },
+      {
+       "id": "https://openalex.org/C15744967",
+       "wikidata": "https://www.wikidata.org/wiki/Q9418",
+       "display_name": "Psychology",
+       "level": 0,
+       "score": 0.5655019283294678
+      },
+      {
+       "id": "https://openalex.org/C554936623",
+       "wikidata": "https://www.wikidata.org/wiki/Q199657",
+       "display_name": "Reading (process)",
+       "level": 2,
+       "score": 0.46189820766448975
+      }
+     ],
+     "mesh": [],
+     "locations_count": 1,
+     "locations": [
+      {
+       "id": "pmh:oai:kclpure.kcl.ac.uk:publications/6ed7aaf2-4c6b-42b8-bd5d-61c85c4df923",
+       "doi": null,
+       "is_oa": false,
+       "landing_page_url": "https://kclpure.kcl.ac.uk/portal/en/publications/6ed7aaf2-4c6b-42b8-bd5d-61c85c4df923",
+       "pdf_url": null,
+       "source": {
+        "id": "https://openalex.org/S4306400216",
+        "display_name": "Research Portal (King's College London)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I183935753",
+        "host_organization_name": "King's College London",
+        "host_organization_lineage": [
+         "https://openalex.org/I183935753"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+       },
+       "license": null,
+       "license_id": null,
+       "version": "publishedVersion",
+       "is_accepted": true,
+       "is_published": true,
+       "raw_source_name": "Bullmore, E T, Horwitz, B, Curtis, V A, Morris, R, McGuire, P, Sharma, T, Williams, S, Murray, R & Brammer, M 1997, 'A neurocognitive network for reading, semantic decision and inner speech: Path analysis of fMRI data in normal and Schizophrenic subjects', Society for Neuroscience Abstracts, vol. 23, no. 1-2, pp. 2227.",
+       "raw_type": "info:eu-repo/semantics/publishedVersion"
+      }
+     ],
+     "best_oa_location": null,
+     "sustainable_development_goals": [],
+     "study_designs": [],
+     "awards": [],
+     "funders": [],
+     "has_content": {
+      "grobid_xml": false,
+      "pdf": false
+     },
+     "content_urls": null,
+     "referenced_works_count": 0,
+     "referenced_works": [],
+     "related_works": [
+      "https://openalex.org/W2891129833",
+      "https://openalex.org/W6922706114",
+      "https://openalex.org/W2397715887"
+     ],
+     "abstract_inverted_index": null,
+     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2736814452",
+     "counts_by_year": [],
+     "updated_date": "2026-11-20T13:11:24.684918",
+     "created_date": "2017-07-31T00:00:00"
+    },
+    {
+     "id": "https://openalex.org/W632459864",
+     "doi": "https://doi.org/10.15502/9783958570801",
+     "title": "Thought, Language, and Inner Speech",
+     "display_name": "Thought, Language, and Inner Speech",
+     "alternate_titles": [],
+     "relevance_score": 59.88184,
+     "publication_year": 2015,
+     "publication_date": "2015-01-01",
+     "publication_date_precision": "year",
+     "ids": {
+      "openalex": "https://openalex.org/W632459864",
+      "doi": "https://doi.org/10.15502/9783958570801",
+      "mag": "632459864"
+     },
+     "language": "en",
+     "primary_location": {
+      "id": "doi:10.15502/9783958570801",
+      "doi": "https://doi.org/10.15502/9783958570801",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.15502/9783958570801",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "article-journal"
+     },
+     "parent_works": [],
+     "lineage": [
+      "https://openalex.org/W632459864"
+     ],
+     "child_works_count": 0,
+     "pull_notice_works": [],
+     "type": "article",
+     "is_traditional": true,
+     "indexed_in": [
+      "datacite"
+     ],
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://doi.org/10.15502/9783958570801",
+      "any_repository_has_fulltext": true
+     },
+     "authorships": [
+      {
+       "author_position": "first",
+       "author": {
+        "id": "https://openalex.org/A5059737501",
+        "display_name": "Adina L. Roskies",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0003-2738-916X",
+        "observed_orcids": [
+         "https://orcid.org/0000-0003-2738-916X"
+        ]
+       },
+       "acted_on_behalf_of": [],
+       "institutions": [],
+       "countries": [],
+       "is_corresponding": true,
+       "contributor_roles": [],
+       "raw_author_name": "Roskies, Adina",
+       "raw_affiliation_strings": [],
+       "raw_orcid": null,
+       "affiliations": []
+      }
+     ],
+     "institutions": [],
+     "countries_distinct_count": 0,
+     "institutions_distinct_count": 0,
+     "corresponding_author_ids": [
+      "https://openalex.org/A5059737501"
+     ],
+     "corresponding_institution_ids": [],
+     "apc_list": null,
+     "apc_paid": null,
+     "fwci": 2.7688,
+     "is_authors_truncated": false,
+     "has_fulltext": false,
+     "cited_by_count": 3,
+     "reviewed_by_count": 0,
+     "citation_normalized_percentile": {
+      "value": 0.8919093,
+      "is_in_top_1_percent": false,
+      "is_in_top_10_percent": false
+     },
+     "cited_by_percentile_year": {
+      "min": 69,
+      "max": 73
+     },
+     "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null
+     },
+     "is_retracted": false,
+     "is_pulled": false,
+     "is_paratext": false,
+     "is_xpac": false,
+     "primary_topic": {
+      "id": "https://openalex.org/T10258",
+      "display_name": "Philosophy and Theoretical Science",
+      "score": 0.8949999809265137,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1211",
+       "display_name": "Philosophy"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     "topics": [
+      {
+       "id": "https://openalex.org/T10258",
+       "display_name": "Philosophy and Theoretical Science",
+       "score": 0.8949999809265137,
+       "subfield": {
+        "id": "https://openalex.org/subfields/1211",
+        "display_name": "Philosophy"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T12694",
+       "display_name": "Categorization, perception, and language",
+       "score": 0.04390000179409981,
+       "subfield": {
+        "id": "https://openalex.org/subfields/3205",
+        "display_name": "Experimental and Cognitive Psychology"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T12558",
+       "display_name": "Wittgensteinian philosophy and applications",
+       "score": 0.009100000374019146,
+       "subfield": {
+        "id": "https://openalex.org/subfields/1211",
+        "display_name": "Philosophy"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "id": "https://openalex.org/keywords/inner-speech",
+       "display_name": "inner speech",
+       "score": 0.7559999823570251
+      },
+      {
+       "id": "https://openalex.org/keywords/language-and-thought",
+       "display_name": "language and thought",
+       "score": 0.8309999704360962
+      },
+      {
+       "id": "https://openalex.org/keywords/david-lewis",
+       "display_name": "David Lewis",
+       "score": 0.42399999499320984
+      }
+     ],
+     "concepts": [
+      {
+       "id": "https://openalex.org/C25343380",
+       "wikidata": "https://www.wikidata.org/wiki/Q277521",
+       "display_name": "Relation (database)",
+       "level": 2,
+       "score": 0.7710158228874207
+      },
+      {
+       "id": "https://openalex.org/C169900460",
+       "wikidata": "https://www.wikidata.org/wiki/Q2200417",
+       "display_name": "Cognition",
+       "level": 2,
+       "score": 0.4904799163341522
+      },
+      {
+       "id": "https://openalex.org/C111472728",
+       "wikidata": "https://www.wikidata.org/wiki/Q9471",
+       "display_name": "Epistemology",
+       "level": 1,
+       "score": 0.47925567626953125
+      }
+     ],
+     "mesh": [],
+     "locations_count": 2,
+     "locations": [
+      {
+       "id": "doi:10.15502/9783958570801",
+       "doi": "https://doi.org/10.15502/9783958570801",
+       "is_oa": true,
+       "landing_page_url": "https://doi.org/10.15502/9783958570801",
+       "pdf_url": null,
+       "source": null,
+       "license": null,
+       "license_id": null,
+       "version": null,
+       "is_accepted": false,
+       "is_published": false,
+       "raw_source_name": null,
+       "raw_type": "article-journal"
+      },
+      {
+       "id": "mag:632459864",
+       "doi": null,
+       "is_oa": false,
+       "landing_page_url": "https://open-mind.net/papers/thought-language-and-inner-speech",
+       "pdf_url": null,
+       "source": null,
+       "license": null,
+       "license_id": null,
+       "version": null,
+       "is_accepted": false,
+       "is_published": false,
+       "raw_source_name": null,
+       "raw_type": null
+      }
+     ],
+     "best_oa_location": {
+      "id": "doi:10.15502/9783958570801",
+      "doi": "https://doi.org/10.15502/9783958570801",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.15502/9783958570801",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "article-journal"
+     },
+     "sustainable_development_goals": [],
+     "study_designs": [],
+     "awards": [],
+     "funders": [],
+     "has_content": {
+      "grobid_xml": false,
+      "pdf": false
+     },
+     "content_urls": null,
+     "referenced_works_count": 6,
+     "referenced_works": [
+      "https://openalex.org/W11076653",
+      "https://openalex.org/W142157839",
+      "https://openalex.org/W1982235389"
+     ],
+     "related_works": [
+      "https://openalex.org/W6926732844",
+      "https://openalex.org/W4399218998",
+      "https://openalex.org/W2020746012"
+     ],
+     "abstract_inverted_index": {
+      "Pompe-Alama\u2019s": [
+       0
+      ],
+      "commentary": [
+       1
+      ],
+      "raises": [
+       2
+      ],
+      "interesting": [
+       3
+      ],
+      "issues": [
+       4
+      ],
+      "regarding": [
+       5
+      ],
+      "the": [
+       6,
+       17,
+       43
+      ],
+      "nature": [
+       7
+      ],
+      "of": [
+       8,
+       45,
+       49
+      ],
+      "thought": [
+       9,
+       34,
+       96
+      ],
+      "and": [
+       10,
+       25,
+       40
+      ],
+      "its": [
+       11
+      ],
+      "relation": [
+       12,
+       94
+      ],
+      "to": [
+       13,
+       22,
+       30
+      ],
+      "language.": [
+       14
+      ],
+      "She": [
+       15
+      ],
+      "underlines": [
+       16
+      ],
+      "evolutionary": [
+       18
+      ],
+      "relationship": [
+       19
+      ],
+      "we": [
+       20
+      ],
+      "have": [
+       21
+      ],
+      "other": [
+       23
+      ],
+      "animals": [
+       24
+      ],
+      "results": [
+       26
+      ],
+      "from": [
+       27
+      ],
+      "cognitive": [
+       28
+      ],
+      "science": [
+       29
+      ],
+      "argue": [
+       31
+      ],
+      "that": [
+       32,
+       42,
+       67
+      ],
+      "human": [
+       33
+      ],
+      "is": [
+       35
+      ],
+      "probably": [
+       36
+      ],
+      "not": [
+       37
+      ],
+      "fundamentally": [
+       38
+      ],
+      "linguistic,": [
+       39
+      ],
+      "notes": [
+       41
+      ],
+      "pull": [
+       44
+      ],
+      "phenomenal": [
+       47
+      ],
+      "experience": [
+       48
+      ],
+      "inner": [
+       50,
+       75
+      ],
+      "speech": [
+       51,
+       76
+      ],
+      "may": [
+       52
+      ],
+      "mislead": [
+       53
+      ],
+      "us": [
+       54
+      ],
+      "into": [
+       55
+      ],
+      "thinking": [
+       56
+      ],
+      "it": [
+       57
+      ],
+      "is.": [
+       58
+      ],
+      "While": [
+       59
+      ],
+      "I": [
+       60,
+       65
+      ],
+      "agree": [
+       61
+      ],
+      "with": [
+       62
+      ],
+      "these": [
+       63
+      ],
+      "claims,": [
+       64
+      ],
+      "disagree": [
+       66
+      ],
+      "Davidson\u2019s": [
+       68
+      ],
+      "own": [
+       69
+      ],
+      "arguments": [
+       70
+      ],
+      "are": [
+       71
+      ],
+      "predicated": [
+       72
+      ],
+      "on": [
+       73
+      ],
+      "an": [
+       74
+      ],
+      "view,": [
+       77
+      ],
+      "raise": [
+       79
+      ],
+      "problems": [
+       80
+      ],
+      "for": [
+       81
+      ],
+      "idea": [
+       83
+      ],
+      "functional": [
+       85
+      ],
+      "imaging": [
+       86
+      ],
+      "will": [
+       87
+      ],
+      "easily": [
+       88
+      ],
+      "resolve": [
+       89
+      ],
+      "debate": [
+       91
+      ],
+      "about": [
+       92
+      ],
+      "language.fMRI": [
+       98
+      ]
+     },
+     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W632459864",
+     "counts_by_year": [
+      {
+       "year": 2019,
+       "cited_by_count": 1
+      },
+      {
+       "year": 2018,
+       "cited_by_count": 2
+      }
+     ],
+     "updated_date": "2026-11-17T12:49:18.490984",
+     "created_date": "2016-06-24T00:00:00"
+    },
+    {
+     "id": "https://openalex.org/W2397715887",
+     "doi": null,
+     "title": "Abnormal neurovascular response in right premotor cortex during inner speech and the relationship to auditory hallucinations in patients with schizophrenia : an fMRI study",
+     "display_name": "Abnormal neurovascular response in right premotor cortex during inner speech and the relationship to auditory hallucinations in patients with schizophrenia : an fMRI study",
+     "alternate_titles": [],
+     "relevance_score": 57.696056,
+     "publication_year": 2014,
+     "publication_date": "2014-01-01",
+     "publication_date_precision": null,
+     "ids": {
+      "openalex": "https://openalex.org/W2397715887",
+      "mag": "2397715887"
+     },
+     "language": "en",
+     "primary_location": {
+      "id": "pmh:oai:irdb.nii.ac.jp:00976:0004093210",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://showa.repo.nii.ac.jp/records/2024",
+      "pdf_url": "https://showa.repo.nii.ac.jp/record/2024/files/ko2600_summary.pdf",
+      "source": {
+       "id": "https://openalex.org/S7407056385",
+       "display_name": "Institutional Repositories DataBase (IRDB)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I184597095",
+       "host_organization_name": "National Institute of Informatics",
+       "host_organization_lineage": [
+        "https://openalex.org/I184597095"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "thesis"
+     },
+     "parent_works": [],
+     "lineage": [
+      "https://openalex.org/W2397715887"
+     ],
+     "child_works_count": 0,
+     "pull_notice_works": [],
+     "type": "dissertation",
+     "is_traditional": true,
+     "indexed_in": [],
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://showa.repo.nii.ac.jp/record/2024/files/ko2600_summary.pdf",
+      "any_repository_has_fulltext": true
+     },
+     "authorships": [
+      {
+       "author_position": "first",
+       "author": {
+        "id": "https://openalex.org/A5027332407",
+        "display_name": "\u6f84 \u9577\u8c37\u5ddd",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+       },
+       "acted_on_behalf_of": [],
+       "institutions": [
+        {
+         "id": "https://openalex.org/I119182057",
+         "display_name": "SHOWA Medical University",
+         "ror": "https://ror.org/04mzk4q39",
+         "country_code": "JP",
+         "type": "education",
+         "lineage": [
+          "https://openalex.org/I119182057"
+         ]
+        }
+       ],
+       "countries": [
+        "JP"
+       ],
+       "is_corresponding": true,
+       "contributor_roles": [],
+       "raw_author_name": "\u9577\u8c37\u5ddd \u6f84",
+       "raw_affiliation_strings": [
+        "\u662d\u548c\u5927\u5b66 / Showa University"
+       ],
+       "raw_orcid": null,
+       "affiliations": [
+        {
+         "raw_affiliation_string": "\u662d\u548c\u5927\u5b66 / Showa University",
+         "institution_ids": [
+          "https://openalex.org/I119182057"
+         ]
+        }
+       ]
+      }
+     ],
+     "institutions": [],
+     "countries_distinct_count": 1,
+     "institutions_distinct_count": 1,
+     "corresponding_author_ids": [
+      "https://openalex.org/A5027332407"
+     ],
+     "corresponding_institution_ids": [
+      "https://openalex.org/I119182057"
+     ],
+     "apc_list": null,
+     "apc_paid": null,
+     "fwci": null,
+     "is_authors_truncated": false,
+     "has_fulltext": true,
+     "cited_by_count": 0,
+     "reviewed_by_count": 0,
+     "citation_normalized_percentile": null,
+     "cited_by_percentile_year": null,
+     "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null
+     },
+     "is_retracted": false,
+     "is_pulled": false,
+     "is_paratext": false,
+     "is_xpac": false,
+     "primary_topic": {
+      "id": "https://openalex.org/T10023",
+      "display_name": "Schizophrenia research and treatment",
+      "score": 0.5375999808311462,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2738",
+       "display_name": "Psychiatry and Mental health"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     "topics": [
+      {
+       "id": "https://openalex.org/T10023",
+       "display_name": "Schizophrenia research and treatment",
+       "score": 0.5375999808311462,
+       "subfield": {
+        "id": "https://openalex.org/subfields/2738",
+        "display_name": "Psychiatry and Mental health"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/27",
+        "display_name": "Medicine"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/4",
+        "display_name": "Health Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T13397",
+       "display_name": "Hallucinations in medical conditions",
+       "score": 0.4058000147342682,
+       "subfield": {
+        "id": "https://openalex.org/subfields/2805",
+        "display_name": "Cognitive Neuroscience"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/28",
+        "display_name": "Neuroscience"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+       }
+      },
+      {
+       "id": "https://openalex.org/T12308",
+       "display_name": "Mental Health and Psychiatry",
+       "score": 0.004999999888241291,
+       "subfield": {
+        "id": "https://openalex.org/subfields/1211",
+        "display_name": "Philosophy"
+       },
+       "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+       },
+       "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "id": "https://openalex.org/keywords/inner-speech",
+       "display_name": "inner speech",
+       "score": 0.9200000166893005
+      },
+      {
+       "id": "https://openalex.org/keywords/auditory-hallucinations",
+       "display_name": "auditory hallucinations",
+       "score": 0.925000011920929
+      },
+      {
+       "id": "https://openalex.org/keywords/schizophrenia",
+       "display_name": "schizophrenia",
+       "score": 0.9950000047683716
+      }
+     ],
+     "concepts": [
+      {
+       "id": "https://openalex.org/C2776706361",
+       "wikidata": "https://www.wikidata.org/wiki/Q1054088",
+       "display_name": "Auditory hallucination",
+       "level": 3,
+       "score": 0.6928597688674927
+      },
+      {
+       "id": "https://openalex.org/C15744967",
+       "wikidata": "https://www.wikidata.org/wiki/Q9418",
+       "display_name": "Psychology",
+       "level": 0,
+       "score": 0.650610089302063
+      },
+      {
+       "id": "https://openalex.org/C105572291",
+       "wikidata": "https://www.wikidata.org/wiki/Q7002775",
+       "display_name": "Neurovascular bundle",
+       "level": 2,
+       "score": 0.6277836561203003
+      }
+     ],
+     "mesh": [],
+     "locations_count": 2,
+     "locations": [
+      {
+       "id": "pmh:oai:irdb.nii.ac.jp:00976:0004093210",
+       "doi": null,
+       "is_oa": true,
+       "landing_page_url": "https://showa.repo.nii.ac.jp/records/2024",
+       "pdf_url": "https://showa.repo.nii.ac.jp/record/2024/files/ko2600_summary.pdf",
+       "source": {
+        "id": "https://openalex.org/S7407056385",
+        "display_name": "Institutional Repositories DataBase (IRDB)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I184597095",
+        "host_organization_name": "National Institute of Informatics",
+        "host_organization_lineage": [
+         "https://openalex.org/I184597095"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+       },
+       "license": null,
+       "license_id": null,
+       "version": "submittedVersion",
+       "is_accepted": false,
+       "is_published": false,
+       "raw_source_name": null,
+       "raw_type": "thesis"
+      },
+      {
+       "id": "mag:2397715887",
+       "doi": null,
+       "is_oa": false,
+       "landing_page_url": "http://ci.nii.ac.jp/naid/500000940434",
+       "pdf_url": null,
+       "source": null,
+       "license": null,
+       "license_id": null,
+       "version": null,
+       "is_accepted": false,
+       "is_published": false,
+       "raw_source_name": null,
+       "raw_type": null
+      }
+     ],
+     "best_oa_location": {
+      "id": "pmh:oai:irdb.nii.ac.jp:00976:0004093210",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://showa.repo.nii.ac.jp/records/2024",
+      "pdf_url": "https://showa.repo.nii.ac.jp/record/2024/files/ko2600_summary.pdf",
+      "source": {
+       "id": "https://openalex.org/S7407056385",
+       "display_name": "Institutional Repositories DataBase (IRDB)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I184597095",
+       "host_organization_name": "National Institute of Informatics",
+       "host_organization_lineage": [
+        "https://openalex.org/I184597095"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "thesis"
+     },
+     "sustainable_development_goals": [
+      {
+       "id": "https://metadata.un.org/sdg/3",
+       "display_name": "Good health and well-being",
+       "score": 0.8199999928474426
+      }
+     ],
+     "study_designs": [],
+     "awards": [],
+     "funders": [],
+     "has_content": {
+      "grobid_xml": true,
+      "pdf": true
+     },
+     "content_urls": {
+      "pdf": "https://content.openalex.org/works/W2397715887.pdf",
+      "grobid_xml": "https://content.openalex.org/works/W2397715887.grobid-xml"
+     },
+     "referenced_works_count": 0,
+     "referenced_works": [],
+     "related_works": [
+      "https://openalex.org/W2001515494",
+      "https://openalex.org/W2032371106",
+      "https://openalex.org/W2033113476"
+     ],
+     "abstract_inverted_index": null,
+     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2397715887",
+     "counts_by_year": [],
+     "updated_date": "2026-11-26T09:34:50.682384",
+     "created_date": "2016-06-24T00:00:00"
+    }
+   ],
+   "group_by": []
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": true,
+  "total": 2816,
+  "first": {
+   "provider": "openalex",
+   "id": "W2736814452",
+   "title": "A neurocognitive network for reading, semantic decision and inner speech: Path analysis of fMRI data in normal and Schizophrenic subjects",
+   "url": "https://openalex.org/W2736814452",
+   "text": "reading semantic judgment inner speech",
+   "kind": "paper",
+   "extra": {
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "year": 1997,
+    "open_access": false,
+    "cited_by": 3
+   }
+  }
+ }
+}

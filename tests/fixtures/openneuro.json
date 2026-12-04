@@ -1,0 +1,115 @@
+{
+ "provider": "openneuro",
+ "query": "\"inner speech\"",
+ "responses": [
+  {
+   "data": {
+    "datasets": {
+     "pageInfo": {
+      "hasNextPage": true,
+      "endCursor": "eyJvZmZzZXQiOjEwMH0=",
+      "count": 1971
+     },
+     "edges": [
+      {
+       "node": {
+        "id": "ds000001",
+        "created": "2016-10-12T23:40:22.670Z",
+        "latestSnapshot": {
+         "tag": "1.0.0",
+         "description": {
+          "Name": "Balloon Analog Risk-taking Task"
+         },
+         "summary": {
+          "tasks": [
+           "balloon analog risk task"
+          ],
+          "modalities": [
+           "mri"
+          ],
+          "primaryModality": "mri"
+         },
+         "readme": "This dataset was obtained from the OpenfMRI project (http://www.openfmri.org).\nAccession #: ds000001\nDescription: Balloon Analog Risk Task\n\nPlease cite the following references if you use these data:\n\nSchonberg TS, Fox CR, Mumford JA, Congdon E, Trepel C, Poldrack RA (2012). Decreasing ventromedial prefrontal cortex activity during sequential risk-taking: An fMRI investigation of the Balloon Analogue Risk Task. Frontiers in Decision Neuroscience, 6:80 doi: 10.3389/fnins.2012.00080\n\n\nRelease history:\n7/10/2012: initial release\n\n3/21/2013: Updated release with QA information\n\n2/18/2016: Fixed orientation information in nifti headers for more consistent left-right determination\n\n\nThis dataset is made available under the Public Domain Dedication and License \nv1.0, whose full text can be found at \nhttp://www.opendatacommons.org/licenses/pddl/1.0/. \nWe hope that all users will follow the ODC Attribution/Share-Alike \nCommunity Norms (http://www.opendatacommons.org/norms/odc-by-sa/); \nin particular, while not legally required, we hope that all users \nof the data will acknowledge the OpenfMRI project and NSF Grant \nOCI-1131441 (R. Poldrack, PI) in any publications.\n"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "ds000002",
+        "created": "2016-10-12T23:50:53.705Z",
+        "latestSnapshot": {
+         "tag": "00002",
+         "description": {
+          "Name": "Classification learning"
+         },
+         "summary": {
+          "tasks": [
+           "deterministic classification",
+           "mixed event-related probe",
+           "probabilistic classification"
+          ],
+          "modalities": [
+           "mri"
+          ],
+          "primaryModality": "mri"
+         },
+         "readme": "This dataset was obtained from the OpenfMRI project (http://www.openfmri.org).\nAccession #: ds002\nDescription: Classification learning\n\nPlease cite the following references if you use these data:\n\nAron, A.R., Gluck, M.A., Poldrack, R.A. (2006). Long-term test-retest reliability of functional MRI in a classification learning task. Neuroimage, 29(3):1000-6\n\n\nRelease history:\n10/06/2011: initial release\n3/21/2013: Updated release with QA information\n\nThis dataset is made available under the Public Domain Dedication and License \nv1.0, whose full text can be found at \nhttp://www.opendatacommons.org/licenses/pddl/1.0/. \nWe hope that all users will follow the ODC Attribution/Share-Alike \nCommunity Norms (http://www.opendatacommons.org/norms/odc-by-sa/); \nin particular, while not legally required, we hope that all users \nof the data will acknowledge the OpenfMRI project and NSF Grant \nOCI-1131441 (R. Poldrack, PI) in any publications.\n"
+        }
+       }
+      },
+      {
+       "node": {
+        "id": "ds000003",
+        "created": "2016-10-13T00:02:24.678Z",
+        "latestSnapshot": {
+         "tag": "1.0.0",
+         "description": {
+          "Name": "Rhyme judgment"
+         },
+         "summary": {
+          "tasks": [
+           "rhyme judgment"
+          ],
+          "modalities": [
+           "mri"
+          ],
+          "primaryModality": "mri"
+         },
+         "readme": "This dataset was obtained from the OpenfMRI project (http://www.openfmri.org).\nAccession #: ds003\nDescription: Rhyme judgment\n\nRelease history:\n10/06/2011: initial release\n3/21/2013: Updated release with QA information\n2/18/2016: Updated orientation information in nifti headers for improved left-right determination\n\nThis dataset is made available under the Public Domain Dedication and License \nv1.0, whose full text can be found at \nhttp://www.opendatacommons.org/licenses/pddl/1.0/. \nWe hope that all users will follow the ODC Attribution/Share-Alike \nCommunity Norms (http://www.opendatacommons.org/norms/odc-by-sa/); \nin particular, while not legally required, we hope that all users \nof the data will acknowledge the OpenfMRI project and NSF Grant \nOCI-1131441 (R. Poldrack, PI) in any publications.\n"
+        }
+       }
+      }
+     ]
+    }
+   },
+   "extensions": {
+    "openneuro": {
+     "version": "5.13.0"
+    }
+   }
+  }
+ ],
+ "expect": {
+  "n": 3,
+  "next_is_none": false,
+  "total": 1971,
+  "first": {
+   "provider": "openneuro",
+   "id": "ds000001",
+   "title": "Balloon Analog Risk-taking Task",
+   "url": "https://openneuro.org/datasets/ds000001",
+   "text": "balloon analog risk task This dataset was obtained from the OpenfMRI project (http://www.openfmri.org).\nAccession #: ds000001\nDescription: Balloon Analog Risk Task\n\nPlease cite the following references if you use these data:\n\nSchonberg TS, Fox CR, Mumford JA, Congdon E, Trepel C, Poldrack RA (2012). Decreasing ventromedial prefrontal cortex activity during sequential risk-taking: An fMRI investigation of the Balloon Analogue Risk Task. Frontiers in Decision Neuroscience, 6:80 doi: 10.3389/fnins.2012.00080\n\n\nRelease history:\n7/10/2012: initial release\n\n3/21/2013: Updated release with QA information\n\n2/18/2016: Fixed orientation information in nifti headers for more consistent left-right determination\n\n\nThis dataset is made available under the Public Domain Dedication and License \nv1.0, whose full text can be found at \nhttp://www.opendatacommons.org/licenses/pddl/1.0/. \nWe hope that all users will follow the ODC Attribution/Share-Alike \nCommunity Norms (http://www.opendatacommons.org/norms/odc-by-sa/); \nin particular, while not legally required, we hope that all users \nof the data will acknowledge the OpenfMRI project and NSF Grant \nOCI-1131441 (R. Poldrack, PI) in any publications.\n",
+   "kind": "dataset",
+   "extra": {
+    "tasks": [
+     "balloon analog risk task"
+    ],
+    "modalities": [
+     "mri"
+    ],
+    "snapshot": "1.0.0",
+    "created": "2016-10-12T23:40:22.670Z"
+   }
+  }
+ }
+}
