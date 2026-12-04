@@ -26,4 +26,4 @@ if git remote get-url origin >/dev/null 2>&1; then
 else
 	git remote add origin "$Remote"
 fi
-git push origin main
+git push origin "$(git branch --show-current)"

@@ -25,13 +25,13 @@ defaults:
 # All optional unless a provider says it needs one (`dsearch providers`).
 # `dsearch keys import <PaperReferenceManager config.yaml>` fills matching ones.
 keys:
-  github: cmd:gh auth token           # GitHub code/repository search requires a token
-  huggingface: ""                     # hf_... ; raises rate limits
-  kaggle: file:~/.kaggle/kaggle.json  # Kaggle requires username + key
-  openalex: ""                        # free at openalex.org; higher limits
-  semanticscholar: ""                 # free on request; anonymous access is shared and throttled
-  ncbi: ""                            # NCBI E-utilities: 10 instead of 3 requests a second
-  zenodo: ""                          # personal access token: pages of 100 instead of 25
+  github: cmd:gh auth token
+  huggingface: ""
+  kaggle: file:~/.kaggle/kaggle.json
+  openalex: ""
+  semanticscholar: ""
+  ncbi: ""
+  zenodo: ""
   osf: ""
   figshare: ""
   core: ""

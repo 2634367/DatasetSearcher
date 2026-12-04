@@ -8,6 +8,10 @@ from ..syntax import LUCENE
 from .base import Provider
 
 API = "https://www.ebi.ac.uk/europepmc/webservices/rest"
+# One pace for every Europe PMC request, including those OpenNeuro's deep pass
+# makes: Http throttles by the name "europepmc", so all callers share it, and
+# slows it further on its own when Europe PMC answers 429/5xx.
+INTERVAL = 0.1
 
 
 class EuropePMC(Provider):
@@ -15,6 +19,7 @@ class EuropePMC(Provider):
     kind = "papers"
     syntax = LUCENE.with_(near="~{n}")   # proximity phrases checked live
     home = "https://europepmc.org"
+    min_interval = INTERVAL
     deep_workers = 8
     data_filter = ("(" + " OR ".join(f'"{w}"' for w in REPOSITORY_WORDS) + ")"
                    " AND IN_EPMC:Y AND OPEN_ACCESS:Y")
@@ -57,7 +62,8 @@ class EuropePMC(Provider):
 def fulltext(provider: Provider, pmcid: str) -> str:
     """Plain text of an open-access paper ('' if Europe PMC has none)."""
     x = provider.http.request("europepmc", f"{API}/{pmcid}/fullTextXML",
-                              as_json=False, ok404=True) or ""
+                              as_json=False, ok404=True,
+                              min_interval=INTERVAL) or ""
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x))
 
 
@@ -65,5 +71,6 @@ def papers_mentioning(provider: Provider, phrase: str, n: int) -> list[str]:
     """PMCIDs of up to n open-access papers whose text contains phrase."""
     j = provider.http.request("europepmc", f"{API}/search", params={
         "query": f'"{phrase}" AND OPEN_ACCESS:Y', "format": "json",
-        "resultType": "lite", "pageSize": max(1, n)})
+        "resultType": "lite", "pageSize": max(1, n)},
+        min_interval=INTERVAL)
     return [p["pmcid"] for p in j.get("resultList", {}).get("result", []) if p.get("pmcid")][:n]

@@ -41,6 +41,8 @@ class Http:
                  cache_days: float = 30, retries: int = 8, timeout: float = 90,
                  stop: threading.Event | None = None):
         self.s = requests.Session()
+        for scheme in ("https://", "http://"):   # room for every worker thread
+            self.s.mount(scheme, requests.adapters.HTTPAdapter(pool_connections=32, pool_maxsize=32))
         ua = f"datasetsearcher/{__version__} (research search tool"
         self.s.headers["User-Agent"] = ua + (f"; mailto:{contact})" if contact else ")")
         self.contact = contact
@@ -49,6 +51,7 @@ class Http:
         self.retries, self.timeout = retries, timeout
         self.stop = stop or threading.Event()
         self._last: dict[str, float] = {}
+        self._pace: dict[str, float] = {}   # learned gap per provider; grows on 429/5xx
         self._locks: dict[str, threading.Lock] = {}
         self._guard = threading.Lock()
 
@@ -57,7 +60,20 @@ class Http:
         if self.stop.wait(max(0.0, seconds)):
             raise Stopped()
 
+    def _slower(self, provider: str, floor: float) -> None:
+        """A site said slow down: double its gap (at least 0.5 s, at most 10 s)."""
+        with self._guard:
+            self._pace[provider] = min(10.0, max(0.5, floor, 2 * self._pace.get(provider, 0)))
+
+    def _faster(self, provider: str) -> None:
+        """Each success eases the learned gap back toward the site's own minimum."""
+        if self._pace.get(provider):
+            with self._guard:
+                p = self._pace[provider] * 0.97
+                self._pace[provider] = p if p > 0.05 else 0.0
+
     def _throttle(self, provider: str, interval: float) -> None:
+        interval = max(interval, self._pace.get(provider, 0.0))
         if interval <= 0:
             return
         with self._guard:
@@ -107,12 +123,14 @@ class Http:
                 break
             if r.status_code in RETRY_STATUS + tuple(retry_status):
                 last_err = HTTPError(r.status_code, r.url, r.text)
+                self._slower(provider, min_interval)
                 ra = r.headers.get("Retry-After", "")
                 self._sleep(min(120, float(ra) if ra.replace(".", "", 1).isdigit() else 2 ** i))
                 continue
             if r.status_code >= 400:
                 raise HTTPError(r.status_code, r.url, r.text)
             body = r.json() if as_json else r.text
+            self._faster(provider)
             break
         else:
             raise last_err or HTTPError(0, url)

@@ -25,7 +25,7 @@ class OpenNeuro(Provider):
     mode = "enumerate"
     syntax = LOCAL
     home = "https://openneuro.org"
-    deep_workers = 8
+    deep_workers = 16   # S3 is fast; Europe PMC lookups queue on their own pace
     options = {"papers_per_record": 3}
 
     def search(self, query, token, cap):
