@@ -108,7 +108,7 @@ class Runner:
     # -------- progress
     def _bar(self, name: str, stage: str, total, initial: int, unit: str) -> tqdm:
         with self._bar_lock:
-            b = tqdm(total=total, initial=initial, desc=f"{name:<16}"[:16] + (" deep" if stage == "deep" else ""),
+            b = tqdm(total=total, initial=initial, desc=f"{name:<16}"[:16] + {"deep": " deep", "prep": " batch"}.get(stage, ""),
                      unit=unit, position=len(self._bars), leave=True, disable=self.quiet,
                      dynamic_ncols=True)
             self._bars[f"{name}/{stage}"] = b
@@ -200,6 +200,14 @@ class Runner:
         self.state.add_tasks([(plan.name, "deep", r.id, r.id) for r in targets])
         tasks = self.state.tasks(plan.name, "deep")
         todo = [t for t in tasks if t["status"] != "done"]
+        try:
+            prov.prefetch([recs[t["query"]] for t in todo],
+                          lambda total: self._bar(plan.name, "prep", total, 0, "batch").update)
+        except Stopped:
+            return
+        except Exception as e:  # deep() then does each record the slow way
+            self._say(f"{plan.name}: batch step failed, reading records one by one: "
+                      f"{type(e).__name__}: {e}"[:200])
         bar = self._bar(plan.name, "deep", len(tasks), len(tasks) - len(todo), "rec")
 
         def one(t):

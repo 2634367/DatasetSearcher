@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 import re
+from collections import Counter
 import threading
 import time
 from pathlib import Path
@@ -54,6 +55,7 @@ class Http:
         self._pace: dict[str, float] = {}   # learned gap per provider; grows on 429/5xx
         self._locks: dict[str, threading.Lock] = {}
         self._guard = threading.Lock()
+        self.counts: Counter = Counter()   # network requests sent, per provider
 
     # -------- helpers
     def _sleep(self, seconds: float) -> None:
@@ -111,6 +113,8 @@ class Http:
         last_err = None
         for i in range(self.retries + 1):
             self._throttle(provider, min_interval)
+            with self._guard:
+                self.counts[provider] += 1
             try:
                 r = self.s.request(method, url, params=params, json=json_body, data=data,
                                    headers=headers, timeout=timeout or self.timeout)

@@ -1,16 +1,26 @@
 """OpenNeuro: every public dataset is listed and screened locally (name, task
 names, README), not searched. The deep pass reads, for each task-fMRI dataset,
 the top-level task sidecars and descriptions, the first subject's *_bold.json
-and the values in its *_events.tsv, and open papers that cite the accession."""
+and the values in its *_events.tsv, and open papers that cite the accession.
+
+Citing papers are found with one Europe PMC search per dataset, or, with the
+batch_papers option, one search for many accessions at once: each returned
+paper's full text is read to see which of them it mentions, up to
+papers_per_record per dataset. A dataset still short of papers when a batch's
+budget (twice the papers it could use) runs out, or after a paper in its batch
+could not be read, gets its own search; a batch whose search fails leaves all
+its datasets to their own searches."""
 import csv
 import io
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 
+from ..http import Stopped
 from ..records import Page, Record
 from ..syntax import LOCAL
 from .base import Provider
-from .europepmc import fulltext, papers_mentioning
+from .europepmc import fulltext, papers_mentioning, papers_mentioning_any
 
 GQL = "https://openneuro.org/crn/graphql"
 S3 = "https://s3.amazonaws.com/openneuro.org"
@@ -26,7 +36,8 @@ class OpenNeuro(Provider):
     syntax = LOCAL
     home = "https://openneuro.org"
     deep_workers = 16   # S3 is fast; Europe PMC lookups queue on their own pace
-    options = {"papers_per_record": 3}
+    options = {"papers_per_record": 3,
+               "batch_papers": 0}   # datasets per combined Europe PMC search; 0 = one each
 
     def search(self, query, token, cap):
         d = self.get(GQL, "POST", json_body={"query": Q, "variables": {"a": token}})
@@ -58,11 +69,56 @@ class OpenNeuro(Provider):
                 out.append(r)
         return out
 
+    def prefetch(self, records, progress):
+        size, n = int(self.opts["batch_papers"]), int(self.opts["papers_per_record"])
+        self._papers = {}
+        if size < 2 or not n or not records:
+            return
+        ids = [r.id for r in records]
+        groups = [ids[i:i + size] for i in range(0, len(ids), size)]
+        step = progress(len(groups))
+
+        def one(group):
+            try:
+                self._papers.update(self._batch(group, n))
+            except Stopped:
+                raise
+            except Exception:  # this group's datasets get their own searches in deep()
+                pass
+            step(1)
+
+        with ThreadPoolExecutor(max(1, self.deep_workers)) as ex:
+            list(ex.map(one, groups))
+
+    def _batch(self, ids, n):
+        """{accession: PMCIDs} for the accessions one combined search settles."""
+        budget = len(ids) * n * 2
+        pmcids = papers_mentioning_any(self, ids, budget)
+        need = {i.lower(): [] for i in ids}
+        pat = re.compile(r"(?<![0-9a-z])(" + "|".join(map(re.escape, need)) + r")(?!\d)", re.I)
+        missed = False   # a paper that could not be read may have mentioned any accession
+        for pmcid in pmcids:
+            if all(len(v) >= n for v in need.values()):
+                break
+            try:
+                text = fulltext(self, pmcid)
+            except Stopped:
+                raise
+            except Exception:
+                missed = True
+                continue
+            for acc in {m.lower() for m in pat.findall(text)}:
+                if len(need[acc]) < n:
+                    need[acc].append(pmcid)
+        seen_all = len(pmcids) < budget and not missed
+        return {i: need[i.lower()] for i in ids if seen_all or len(need[i.lower()]) >= n}
+
     def deep(self, record):
         parts = [self._files_text(record.id)]
         n = int(self.opts["papers_per_record"])
         if n:
-            for pmcid in papers_mentioning(self, record.id, n):
+            found = getattr(self, "_papers", {}).get(record.id)
+            for pmcid in found if found is not None else papers_mentioning(self, record.id, n):
                 parts.append(f"[paper {pmcid}] " + fulltext(self, pmcid))
         return "\n".join(p for p in parts if p)
 

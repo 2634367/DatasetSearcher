@@ -10,8 +10,9 @@ from .base import Provider
 API = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 # One pace for every Europe PMC request, including those OpenNeuro's deep pass
 # makes: Http throttles by the name "europepmc", so all callers share it, and
-# slows it further on its own when Europe PMC answers 429/5xx.
-INTERVAL = 0.1
+# slows it further on its own when Europe PMC answers 429/5xx. Europe PMC
+# allows 10 requests a second and 500 a minute per IP; 0.12 s keeps under both.
+INTERVAL = 0.12
 
 
 class EuropePMC(Provider):
@@ -65,6 +66,25 @@ def fulltext(provider: Provider, pmcid: str) -> str:
                               as_json=False, ok404=True,
                               min_interval=INTERVAL) or ""
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x))
+
+
+def papers_mentioning_any(provider: Provider, phrases: list[str], limit: int) -> list[str]:
+    """PMCIDs of up to limit open-access papers whose text contains any of
+    phrases, in Europe PMC's relevance order (cursor paging)."""
+    q = "(" + " OR ".join(f'"{p}"' for p in phrases) + ") AND OPEN_ACCESS:Y"
+    out, cursor = [], "*"
+    while len(out) < limit:
+        size = min(1000, max(25, limit - len(out)))
+        j = provider.http.request("europepmc", f"{API}/search", params={
+            "query": q, "format": "json", "resultType": "lite",
+            "pageSize": size, "cursorMark": cursor}, min_interval=INTERVAL)
+        res = j.get("resultList", {}).get("result", [])
+        out += [p["pmcid"] for p in res if p.get("pmcid")]
+        nxt = j.get("nextCursorMark")
+        if len(res) < size or nxt in (None, cursor):
+            break
+        cursor = nxt
+    return out[:limit]
 
 
 def papers_mentioning(provider: Provider, phrase: str, n: int) -> list[str]:

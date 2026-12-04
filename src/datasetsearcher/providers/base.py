@@ -14,6 +14,9 @@ Optional:
                             the local matcher keeps what matches
     deep(record) -> str     extra text read for one record (files, full text)
     deep_targets(records)   which records deep() should read (default all)
+    prefetch(records, progress)  batch work shared by many deep() calls, done
+                            once before them; progress(total) returns a step()
+                            that advances a progress bar
     options = {...}         provider-specific options with defaults, settable
                             in config.yaml (providers.<name>) or a search file
 """
@@ -81,6 +84,9 @@ class Provider:
 
     def deep_targets(self, records: Iterable[Record]) -> list[Record]:
         return list(records)
+
+    def prefetch(self, records: list[Record], progress) -> None:
+        """Optional batch work before deep() runs on records."""
 
     @classmethod
     def has_deep(cls) -> bool:

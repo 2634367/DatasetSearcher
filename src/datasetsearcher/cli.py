@@ -75,12 +75,45 @@ def _load(path, deep=None):
         raise click.ClickException(str(e))
 
 
-def _plans(cfg, search, providers):
+def _plans(cfg, search, providers, options=()):
     only = [p for x in providers for p in x.split(",") if p] or None
     try:
-        return search.plans(registry(), cfg, only)
+        plans = search.plans(registry(), cfg, only)
     except SearchFileError as e:
         raise click.ClickException(str(e))
+    _set_options({p.name: p.options for p in plans}, options)
+    return plans
+
+
+def _set_options(by_name: dict[str, dict], options) -> None:
+    """Apply -o PROVIDER.OPTION=VALUE settings to each provider's options dict."""
+    reg = registry()
+    for o in options:
+        m = re.fullmatch(r"([\w-]+)\.(\w+)=(.*)", o)
+        if not m:
+            raise click.ClickException(f"--option {o!r}: expected PROVIDER.OPTION=VALUE")
+        name, key, value = m.groups()
+        if name not in by_name:
+            raise click.ClickException(f"--option {o!r}: {name} is not in this run")
+        if key not in reg[name].options and key != "min_interval":
+            raise click.ClickException(f"--option {o!r}: {name} has no option {key!r}; "
+                                       f"known: {sorted(reg[name].options)}")
+        by_name[name][key] = yaml.safe_load(value)
+
+
+def _resume_options(folder: Path, options) -> None:
+    """Store -o settings in a stopped run, so it uses them from here on."""
+    if not options:
+        return
+    st = RunState(folder)
+    try:
+        if st.running_pid():
+            raise click.ClickException(f"{folder.name} is running; stop it first (dsearch stop)")
+        plans = st.get("plans", [])
+        _set_options({p["name"]: p.setdefault("options", {}) for p in plans}, options)
+        st.set("plans", plans)
+    finally:
+        st.close()
 
 
 # ---------------------------------------------------------------- plan / run
@@ -129,9 +162,12 @@ def plan(ctx, search_file, providers, deep, full):
               help="override the file's deep: value (read files / full text where a provider can)")
 @click.option("--new", "force_new", is_flag=True, help="start a new run even if one is unfinished")
 @click.option("--resume", "force_resume", is_flag=True, help="resume the unfinished run without asking")
+@click.option("--option", "-o", "options", multiple=True, metavar="PROVIDER.OPTION=VALUE",
+              help="set a provider option for this run, e.g. -o openneuro.batch_papers=20 "
+                   "(`dsearch providers -v` lists options)")
 @click.option("--quiet", "-q", is_flag=True, help="no progress bars")
 @click.pass_context
-def run(ctx, search_file, providers, deep, force_new, force_resume, quiet):
+def run(ctx, search_file, providers, deep, force_new, force_resume, options, quiet):
     """Run a search. Ctrl-C stops cleanly; `dsearch resume` carries on."""
     cfg, s = _cfg(ctx), _load(search_file, deep)
     if not force_new:
@@ -141,8 +177,9 @@ def run(ctx, search_file, providers, deep, force_new, force_resume, quiet):
             prev = None
         if prev and (force_resume or click.confirm(
                 f"An unfinished run exists ({prev.name}). Resume it?", default=True)):
+            _resume_options(prev, options)
             return _go(Runner(cfg, prev, quiet=quiet))
-    plans = _plans(cfg, s, providers)
+    plans = _plans(cfg, s, providers, options)
     if not plans:
         raise click.ClickException("no providers selected (check kind:, providers: and config.yaml)")
     _go(Runner.create(cfg, s, plans, quiet=quiet))
@@ -161,6 +198,10 @@ def _go(runner: Runner):
     click.echo("\n" + output.table(meta))
     for p, why in (meta.get("paused") or {}).items():
         click.secho(f"{p}: {why}", fg="yellow")
+    sent = runner.http.counts
+    if sent:
+        click.echo("requests sent (cache hits not counted): "
+                   + ", ".join(f"{k} {v}" for k, v in sorted(sent.items())))
     click.echo(f"\nstatus: {status}{' (partial)' if meta['partial'] else ''}")
     click.echo(f"written: {runner.folder}/log.csv, hits.csv, hits.jsonl, run.yaml"
                + (", linked.csv" if meta.get("linked_records") else ""))
@@ -170,11 +211,15 @@ def _go(runner: Runner):
 
 @main.command()
 @click.argument("run_ref", required=False)
+@click.option("--option", "-o", "options", multiple=True, metavar="PROVIDER.OPTION=VALUE",
+              help="change a provider option from here on, e.g. -o openneuro.batch_papers=20")
 @click.option("--quiet", "-q", is_flag=True)
 @click.pass_context
-def resume(ctx, run_ref, quiet):
+def resume(ctx, run_ref, options, quiet):
     """Carry on a stopped run (default: the latest unfinished one)."""
-    _go(Runner(_cfg(ctx), _find_run(_cfg(ctx), run_ref, unfinished=True), quiet=quiet))
+    folder = _find_run(_cfg(ctx), run_ref, unfinished=True)
+    _resume_options(folder, options)
+    _go(Runner(_cfg(ctx), folder, quiet=quiet))
 
 
 @main.command()

@@ -20,8 +20,9 @@ cp config.example.yaml config.yaml        # then fill in keys, or import them (b
 |---|---|
 | `dsearch plan FILE [--deep]` | the exact queries each provider would send |
 | `dsearch run FILE [-p zenodo,osf] [--deep]` | run it; one progress bar per provider. `--deep` overrides the file's `deep:` |
+| `dsearch run FILE -o PROVIDER.OPTION=VALUE` | set a provider option for this run only, e.g. `-o openneuro.batch_papers=20`; the run summary lists requests sent per hub |
 | `dsearch stop [RUN]` / Ctrl-C | finish requests in flight, save, stop |
-| `dsearch resume [RUN]` | carry on from the page it was on |
+| `dsearch resume [RUN] [-o PROVIDER.OPTION=VALUE]` | carry on from the page it was on, optionally with changed provider options |
 | `dsearch cancel [RUN]` | end a run for good, keeping what it got |
 | `dsearch status [NAME]` | every run, per provider: done / total, failures, last error |
 | `dsearch providers [-v]` | hubs, kind, query syntax, deep pass, key status, options |
@@ -40,7 +41,7 @@ A run lives in `results/<search>/<run id>/` (`results/<search>-deep/` for deep r
 - `terms.py` builds every term's variants once: separators (`self-talk`, `self talk`, `selftalk`), plurals (`speech`/`speeches`, `phonemes`/`phoneme`), US/UK spelling (`-ize`/`-ise`), wildcards (`imagin*`), and prefixed words split (`subvocal` / `sub vocal`) when the rest is a real word. The same module compiles the local matcher that re-checks every hit (case, camelCase, separators and plurals tolerated) and also accepts each word's family (`silent` / `silently`, `articulate` / `articulation`), keeping only real English words (wordfreq).
 - `syntax.py`: each provider only declares how its search box reads queries (`LUCENE`, `PHRASE`, `SUBSTRING`, `LOCAL`, or a tweak of one). One renderer turns the terms into that provider's queries: where OR works, many phrases are ORed into one long query (and a query with more hits than the cap is split in half at run time, so nothing is cut off); elsewhere one query per variant. Proximity (`"covert speech"~4`) and wildcards are used only where a site allows them.
 - `http.py`: one client for all hubs, with retries, `Retry-After`, per-hub rate limits, a response cache and an immediate stop. Keys are redacted from errors and never cached.
-- `providers/<name>.py`: one file per hub, usually 30–60 lines. A hub either answers queries (`mode = "query"`) or is listed in full and screened locally (`mode = "enumerate"`: OpenNeuro, NeuroVault, DANDI, NEMAR, NITRC, EBRAINS). An optional `deep()` reads more per record (OpenNeuro sidecars, events and citing papers; Europe PMC full text); it runs only when the search is deep.
+- `providers/<name>.py`: one file per hub, usually 30–60 lines. A hub either answers queries (`mode = "query"`) or is listed in full and screened locally (`mode = "enumerate"`: OpenNeuro, NeuroVault, DANDI, NEMAR, NITRC, EBRAINS). An optional `deep()` reads more per record (OpenNeuro sidecars, events and citing papers; Europe PMC full text); it runs only when the search is deep. OpenNeuro's `batch_papers` option looks up citing papers for many datasets in one Europe PMC search and reads each returned paper to see which datasets it mentions (off by default; whether it saves requests depends on how often the datasets are cited).
 - `runner.py` / `runstate.py`: tasks, paging, caps, progress, stop, resume, cancel.
 
 ### Adding a hub
